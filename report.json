@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T21:38:26.308649+00:00",
+ "generated_at": "2026-11-28T21:37:54.225424+00:00",
  "history_events": 207,
  "snapshot_events": 5,
  "historical_entrants": {
@@ -17,31 +17,31 @@
    "car": "Suzuki Swift Sport KATANA Edition Gr.4",
    "starts": "2026-11-19T18:00:00+11:00",
    "ends": "2026-12-03T17:59:59+11:00",
-   "days_elapsed": 8.6,
-   "days_left": 5.4,
-   "entrants": 99215,
+   "days_elapsed": 9.6,
+   "days_left": 4.4,
+   "entrants": 105178,
    "entrants_projection": {
-    "projected": 124624,
-    "low": 118388,
-    "high": 130183,
-    "events": 4
+    "projected": 125772,
+    "low": 121472,
+    "high": 128337,
+    "events": 5
    },
    "wr_ms": 81409,
    "wr_holder": "Blackwing-_rako",
    "gold_now_ms": 83851,
-   "top100_spread_pct": 1.144,
+   "top100_spread_pct": 1.125,
    "strong_drivers_posted": [
     "MetalGear9493"
    ],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 81291,
-    "gold_ms": 83729,
-    "gold_fast_ms": 83609,
-    "gold_slow_ms": 83828,
-    "final_wr_fast_ms": 81174,
-    "final_wr_slow_ms": 81387,
+    "final_wr_ms": 81304,
+    "gold_ms": 83743,
+    "gold_fast_ms": 83636,
+    "gold_slow_ms": 83825,
+    "final_wr_fast_ms": 81200,
+    "final_wr_slow_ms": 81384,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -53,29 +53,29 @@
    "car": "Peugeot L750R HYbrid Vision Gran Turismo, 2017",
    "starts": "2026-11-26T18:00:00+11:00",
    "ends": "2026-12-10T17:59:59+11:00",
-   "days_elapsed": 1.6,
-   "days_left": 12.4,
-   "entrants": 35791,
+   "days_elapsed": 2.6,
+   "days_left": 11.4,
+   "entrants": 48900,
    "entrants_projection": {
-    "projected": 101513,
-    "low": 101254,
-    "high": 110285,
-    "events": 3
+    "projected": 104284,
+    "low": 102297,
+    "high": 111220,
+    "events": 4
    },
-   "wr_ms": 96852,
+   "wr_ms": 96736,
    "wr_holder": "gyalog_kakukk123",
-   "gold_now_ms": 99757,
-   "top100_spread_pct": 1.679,
+   "gold_now_ms": 99638,
+   "top100_spread_pct": 1.646,
    "strong_drivers_posted": [],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 96443,
-    "gold_ms": 99336,
-    "gold_fast_ms": 99134,
-    "gold_slow_ms": 99529,
-    "final_wr_fast_ms": 96247,
-    "final_wr_slow_ms": 96631,
+    "final_wr_ms": 96340,
+    "gold_ms": 99230,
+    "gold_fast_ms": 99047,
+    "gold_slow_ms": 99418,
+    "final_wr_fast_ms": 96163,
+    "final_wr_slow_ms": 96523,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -87,23 +87,25 @@
    "car": "Ferrari 296 GT3 '23",
    "starts": "2026-11-26T18:00:00+11:00",
    "ends": "2026-12-10T17:59:59+11:00",
-   "days_elapsed": 1.6,
-   "days_left": 12.4,
-   "entrants": 46435,
+   "days_elapsed": 2.6,
+   "days_left": 11.4,
+   "entrants": 64414,
    "entrants_projection": {
-    "projected": 131702,
-    "low": 131366,
-    "high": 143084,
-    "events": 3
+    "projected": 137369,
+    "low": 134752,
+    "high": 146506,
+    "events": 4
    },
    "wr_ms": 96590,
    "wr_holder": "SFE_BRacer",
    "gold_now_ms": 99487,
-   "top100_spread_pct": 1.046,
+   "top100_spread_pct": 0.935,
    "strong_drivers_posted": [
     "Didico__15",
+    "Falcon_Naifx",
     "MetalGear9493",
     "SFE_BRacer",
+    "SFE_Damian",
     "VitaIity_Kylian",
     "Vitality_Kaj"
    ],
@@ -112,9 +114,9 @@
    "predicted": {
     "final_wr_ms": 96590,
     "gold_ms": 99487,
-    "gold_fast_ms": 99285,
+    "gold_fast_ms": 99304,
     "gold_slow_ms": 99487,
-    "final_wr_fast_ms": 96394,
+    "final_wr_fast_ms": 96412,
     "final_wr_slow_ms": 96590,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
