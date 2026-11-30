@@ -300,6 +300,51 @@
       "added": "2026-11-26",
       "was": "data/reference_laps/telemetry_20261126_221032.csv",
       "note": "The world record when recorded; replaced on 27 November by N2_SMoreno's 1:36.767, 4th at the time (the top three, led by SFE_BRacer's 1:36.590, hadn't shared their replays)."
+    },
+    {
+      "file": "daily/2026-11-23_A_kyoto-miyabi_BW-_rarapipi_0-44.096.csv",
+      "kind": "daily race",
+      "race": "A",
+      "track": "Kyoto Driving Park - Miyabi",
+      "car": "Gran Turismo Racing Kart 125 Shifter",
+      "driver": "BW-_ららぴぴ",
+      "lap_ms": 44096,
+      "lap": "0:44.096",
+      "event_start": "2026-11-23",
+      "event_end": "2026-11-30",
+      "added": "2026-11-23",
+      "was": "data/daily/laps/A.csv",
+      "note": "Week of 23 November, race A (Gran Turismo Racing Kart 125 Shifter). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "daily/2026-11-23_B_kyoto-yamagiwa_Baglianza-Corse_1-42.423.csv",
+      "kind": "daily race",
+      "race": "B",
+      "track": "Kyoto Driving Park - Yamagiwa",
+      "car": "Lamborghini Huracán Gr.4",
+      "driver": "Baglianza Corse",
+      "lap_ms": 102423,
+      "lap": "1:42.423",
+      "event_start": "2026-11-23",
+      "event_end": "2026-11-30",
+      "added": "2026-11-23",
+      "was": "data/daily/laps/B.csv",
+      "note": "Week of 23 November, race B (Gr.4 cars, free choice). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "daily/2026-11-23_C_le-mans_N-Lanuza_3-27.843.csv",
+      "kind": "daily race",
+      "race": "C",
+      "track": "24 Heures du Mans Racing Circuit",
+      "car": "BMW M Hybrid V8 '25",
+      "driver": "N. Lanuza",
+      "lap_ms": 207843,
+      "lap": "3:27.843",
+      "event_start": "2026-11-23",
+      "event_end": "2026-11-30",
+      "added": "2026-11-24",
+      "was": "data/daily/laps/C.csv",
+      "note": "Week of 23 November, race C (Le Mans Hypercars, free choice). Replaced Benno3003's lap on 24 November. Recorded on the home laptop over Remote Control."
     }
   ]
 }
