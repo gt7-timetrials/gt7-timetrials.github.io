@@ -137,6 +137,22 @@
    "gold": 108500,
    "silver": 110500,
    "bronze": 118000
+  },
+  {
+   "id": "michelin-raceway-road-atlanta",
+   "track": "Michelin Raceway Road Atlanta",
+   "car": "Volkswagen Beetle Gr.3",
+   "gold": 79300,
+   "silver": 80800,
+   "bronze": 86300
+  },
+  {
+   "id": "daytona-road-course",
+   "track": "Daytona Road Course",
+   "car": "Ford GT Race Car '18",
+   "gold": 107700,
+   "silver": 108800,
+   "bronze": 116200
   }
  ]
 }
