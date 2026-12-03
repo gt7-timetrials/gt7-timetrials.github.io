@@ -345,6 +345,21 @@
       "added": "2026-11-24",
       "was": "data/daily/laps/C.csv",
       "note": "Week of 23 November, race C (Le Mans Hypercars, free choice). Replaced Benno3003's lap on 24 November. Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "time_trials/15401_tokyo_MetalGear9493_1-21.752.csv",
+      "kind": "time trial",
+      "event_id": 15401,
+      "track": "Tokyo Expressway - Central Counterclockwise",
+      "car": "Suzuki Swift Sport KATANA Edition Gr.4",
+      "driver": "MetalGear9493",
+      "lap_ms": 81752,
+      "lap": "1:21.752",
+      "event_start": "2026-11-19",
+      "event_end": "2026-12-03",
+      "added": "2026-11-20",
+      "was": "data/reference_laps/telemetry_20261120_110742.csv",
+      "note": "The world record when recorded. The event ended on 3 December with L-Shooter_RB26's 1:21.373 as the final record."
     }
   ]
 }

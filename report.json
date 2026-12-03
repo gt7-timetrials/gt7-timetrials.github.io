@@ -1,50 +1,14 @@
 {
- "generated_at": "2026-12-02T21:38:33.566192+00:00",
- "history_events": 207,
- "snapshot_events": 5,
+ "generated_at": "2026-12-03T11:10:13.627429+00:00",
+ "history_events": 208,
+ "snapshot_events": 6,
  "historical_entrants": {
-  "median": 162485,
-  "p10": 128580,
-  "p90": 195963,
-  "events": 207
+  "median": 162455,
+  "p10": 127585,
+  "p90": 195941,
+  "events": 208
  },
  "events": [
-  {
-   "event_id": 15401,
-   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15401/",
-   "track": "Tokyo Expressway - Central Counterclockwise",
-   "category": "city",
-   "car": "Suzuki Swift Sport KATANA Edition Gr.4",
-   "starts": "2026-11-19T18:00:00+11:00",
-   "ends": "2026-12-03T17:59:59+11:00",
-   "days_elapsed": 13.6,
-   "days_left": 0.4,
-   "entrants": 122524,
-   "entrants_projection": {
-    "projected": 123773,
-    "low": 123612,
-    "high": 123816,
-    "events": 5
-   },
-   "wr_ms": 81386,
-   "wr_holder": "Blackwing-_rako",
-   "gold_now_ms": 83827,
-   "top100_spread_pct": 1.076,
-   "strong_drivers_posted": [
-    "MetalGear9493"
-   ],
-   "strong_drivers_total": 25,
-   "regular_event": true,
-   "predicted": {
-    "final_wr_ms": 81335,
-    "gold_ms": 83775,
-    "gold_fast_ms": 83705,
-    "gold_slow_ms": 83821,
-    "final_wr_fast_ms": 81267,
-    "final_wr_slow_ms": 81380,
-    "method": "history: time elapsed + top drivers + top-100 spread"
-   }
-  },
   {
    "event_id": 15448,
    "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15448/",
@@ -53,29 +17,29 @@
    "car": "Peugeot L750R HYbrid Vision Gran Turismo, 2017",
    "starts": "2026-11-26T18:00:00+11:00",
    "ends": "2026-12-10T17:59:59+11:00",
-   "days_elapsed": 6.6,
-   "days_left": 7.4,
-   "entrants": 74601,
+   "days_elapsed": 7.2,
+   "days_left": 6.8,
+   "entrants": 76683,
    "entrants_projection": {
-    "projected": 105762,
-    "low": 97958,
-    "high": 110536,
-    "events": 4
+    "projected": 100621,
+    "low": 97011,
+    "high": 105256,
+    "events": 5
    },
    "wr_ms": 96644,
    "wr_holder": "gyalog_kakukk123",
    "gold_now_ms": 99543,
-   "top100_spread_pct": 1.567,
+   "top100_spread_pct": 1.554,
    "strong_drivers_posted": [],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 96361,
-    "gold_ms": 99251,
-    "gold_fast_ms": 99103,
-    "gold_slow_ms": 99387,
-    "final_wr_fast_ms": 96217,
-    "final_wr_slow_ms": 96493,
+    "final_wr_ms": 96392,
+    "gold_ms": 99283,
+    "gold_fast_ms": 99113,
+    "gold_slow_ms": 99415,
+    "final_wr_fast_ms": 96227,
+    "final_wr_slow_ms": 96520,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -87,19 +51,19 @@
    "car": "Ferrari 296 GT3 '23",
    "starts": "2026-11-26T18:00:00+11:00",
    "ends": "2026-12-10T17:59:59+11:00",
-   "days_elapsed": 6.6,
-   "days_left": 7.4,
-   "entrants": 99297,
+   "days_elapsed": 7.2,
+   "days_left": 6.8,
+   "entrants": 102024,
    "entrants_projection": {
-    "projected": 140774,
-    "low": 130386,
-    "high": 147128,
-    "events": 4
+    "projected": 133873,
+    "low": 129070,
+    "high": 140039,
+    "events": 5
    },
    "wr_ms": 96590,
    "wr_holder": "SFE_BRacer",
    "gold_now_ms": 99487,
-   "top100_spread_pct": 0.763,
+   "top100_spread_pct": 0.756,
    "strong_drivers_posted": [
     "Didico__15",
     "Falcon_Naifx",
@@ -115,10 +79,46 @@
    "predicted": {
     "final_wr_ms": 96590,
     "gold_ms": 99487,
-    "gold_fast_ms": 99338,
+    "gold_fast_ms": 99316,
     "gold_slow_ms": 99487,
-    "final_wr_fast_ms": 96445,
+    "final_wr_fast_ms": 96424,
     "final_wr_slow_ms": 96590,
+    "method": "history: time elapsed + top drivers + top-100 spread"
+   }
+  },
+  {
+   "event_id": 15457,
+   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15457/",
+   "track": "Tsukuba Circuit",
+   "category": "circuit",
+   "car": "Mitsubishi Lancer Evolution VIII MR GSR '04",
+   "starts": "2026-12-03T18:00:00+11:00",
+   "ends": "2026-12-17T17:59:59+11:00",
+   "days_elapsed": 0.2,
+   "days_left": 13.8,
+   "entrants": 5903,
+   "entrants_projection": {
+    "projected": 30015,
+    "low": 28500,
+    "high": 32289,
+    "events": 4
+   },
+   "wr_ms": 63593,
+   "wr_holder": "MetalGear9493",
+   "gold_now_ms": 65500,
+   "top100_spread_pct": 1.203,
+   "strong_drivers_posted": [
+    "MetalGear9493"
+   ],
+   "strong_drivers_total": 25,
+   "regular_event": true,
+   "predicted": {
+    "final_wr_ms": 63426,
+    "gold_ms": 65328,
+    "gold_fast_ms": 65191,
+    "gold_slow_ms": 65469,
+    "final_wr_fast_ms": 63293,
+    "final_wr_slow_ms": 63563,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
