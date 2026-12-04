@@ -1,6 +1,6 @@
 {
  "title": "Super License",
- "note": "Medal times in milliseconds, as shown in GT7 (S-10 not yet known). Reference laps (replays beating gold) go in data/license/laps/<test>.csv.",
+ "note": "Medal times in milliseconds, as shown in GT7. Reference laps (replays beating gold) go in data/license/laps/<test>.csv.",
  "tests": [
   {
    "id": "S-1",
@@ -78,9 +78,9 @@
    "id": "S-10",
    "track": "Circuit de Spa-Francorchamps (partly wet)",
    "car": "Porsche 917K '70",
-   "gold": null,
-   "silver": null,
-   "bronze": null
+   "gold": 145600,
+   "silver": 152200,
+   "bronze": 163300
   }
  ]
 }
