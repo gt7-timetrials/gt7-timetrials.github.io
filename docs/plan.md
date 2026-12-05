@@ -13,7 +13,10 @@ Super License tests: keep it simple, and only take on what one person can look a
          then the tab says they're coming.
    - [x] Live on 21 November (#92), with Nürburgring Nordschleife and Red Bull Ring. More tracks as the owner records
          them (straight to main, like reference laps).
-   - [ ] Once there are a few: the site's subtitle and description, the Play listing and the About page mention them.
+   - [x] 21 tracks by 5 December 2026, in the US, Canada, Brazil and Europe; more as the owner records them.
+   - [ ] Now there are plenty: the Play listing (owner, 5 December: it still reads like the first public listing;
+         give the daily races and Circuit Experience more weight), then the site's subtitle and description and the
+         About page.
 
 1. **Daily races** (live since 3 November 2026): each week's three races (A, B, C) with a reference lap each, to
    record or upload against; free car choice races are flagged, so a different car gets no warning.
@@ -156,11 +159,8 @@ Super License tests: keep it simple, and only take on what one person can look a
    Website changes (including reference laps) reach the app straight away. Only changes to the app's own code
    (`android/`) need a new `.aab` uploaded to the Play Console; each build's version number goes up by itself.
 
-3. **More graphs like GT7's own telemetry** (a tester asked for them): the owner is looking at what GT7 shows to decide
-   what else is worth adding. Owner, 5 November: wait for feedback; no whole-lap view (a lap trace means watching it
-   through and is easily forgotten), the corner-by-corner view stays the way in: an overall picture you can click
-   through and take in. Done: steering (see Done) and gear shifts (#85: a square with the new gear wherever either
-   lap changes gear, on the dots close-up). Candidate if asked for: revs.
+3. **More graphs like GT7's own telemetry:** closed (owner, 5 December: no more chart details). Steering and gear
+   shifts were added (see Done); the charts stay as they are.
 
 4. **Line feedback** (going wide, missing the apex, not using the track at the exit). The close-ups already draw both
    lines; the tips say little about the line itself.
@@ -233,6 +233,7 @@ Super License tests: keep it simple, and only take on what one person can look a
 
 ## Done
 
+- **Super License S-10** (Spa, partly wet): medal times and a gold run, so all ten tests are in.
 - **Easier to read** (#95, 23 November): a headline under the lap (the corner with most to gain and where in it,
   with See why); explanations (bars, colours, medal times) open on a first visit and folded after Got it; the corner
   panel shows three tips then More tips, the dots close-up first with the pedals along both lines folded, and the
@@ -327,7 +328,6 @@ Kept short; the details are in the pull requests and the git history.
   the reference.
 - Lap consistency across several laps (lock-up detection: done, see Done).
 - Compare any two recordings (for example your own laps against each other).
-- Super License S-10 (Spa, partly wet): medal times and a gold reference run, once the owner has unlocked it.
 - Drivers page: country flags and search. Link previews (Open Graph) for posts.
 - Snapshot file names use the UTC date, not Melbourne's.
 
