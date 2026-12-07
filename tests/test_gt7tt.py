@@ -1,6 +1,7 @@
 """Run with: python -m unittest discover tests"""
 import csv
 import json
+import re
 import sys
 import os
 import random
@@ -510,6 +511,19 @@ fs.writeFileSync(process.argv[3], [`${c.loop} ${c.step}`, c.x.join(" "), c.z.joi
             self.assertLess(float(done[4]), 0.03, "steady presses: a small spread")
         out = self.cue_check("calibrate", "0.2", "0", "1")  # two of six pressed badly: missed and way off
         self.assertIn(" 4 true ", out[-1])
+
+    def test_recorder_app_shares_the_recorder(self):
+        """The owner's recorder app (android/recorder) builds from the app's recorder code: the files it names exist."""
+        root = os.path.join(self.HERE, "..", "android")
+        with open(os.path.join(root, "settings.gradle")) as f:
+            self.assertIn('":recorder"', f.read())
+        with open(os.path.join(root, "recorder", "build.gradle")) as f:
+            gradle = f.read()
+        names = re.findall(r'"io/github/gt7timetrials/(\w+\.java)"', gradle)
+        self.assertIn("Recorder.java", names)
+        for name in names:
+            here = [os.path.join(root, d, "src", "main", "java", "io", "github", "gt7timetrials", name) for d in ("app", "recorder")]
+            self.assertTrue(any(os.path.exists(p) for p in here), name)
 
     def test_records_a_lap_from_a_fake_playstation(self):
         out = os.path.join(self.tmp, "phone.csv")

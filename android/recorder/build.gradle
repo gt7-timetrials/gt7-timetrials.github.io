@@ -1,0 +1,55 @@
+plugins {
+    id "com.android.application"
+}
+
+// The owner's recorder: GT7's telemetry recorded on the phone and saved to Downloads, like tools/telemetry.py on a
+// computer, for the reference laps, daily races and Circuit Experience runs. Not on Google Play: an APK on the
+// "android-recorder" release. It shares the app's recorder code (Recorder, Telemetry, Feed) unchanged.
+android {
+    namespace "io.github.gt7timetrials.recorder"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "io.github.gt7timetrials.recorder"
+        minSdk 29
+        targetSdk 36
+        versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1") as int)
+        versionName "0.1." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+    }
+
+    sourceSets {
+        main {
+            java {
+                srcDir "../app/src/main/java"
+                include "io/github/gt7timetrials/Recorder.java", "io/github/gt7timetrials/Telemetry.java",
+                        "io/github/gt7timetrials/Feed.java", "io/github/gt7timetrials/RecorderActivity.java",
+                        "io/github/gt7timetrials/RecordingService.java"
+            }
+        }
+    }
+
+    signingConfigs {
+        // the same private test key as the test and beta apps (GitHub Actions writes it from the secrets), so each
+        // build installs over the last; a build on a computer is signed with its debug key
+        if (System.getenv("TEST_KEYSTORE")) {
+            test {
+                storeFile file(System.getenv("TEST_KEYSTORE"))
+                storePassword System.getenv("TEST_KEYSTORE_PASSWORD")
+                keyAlias "test"
+                keyPassword System.getenv("TEST_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig System.getenv("TEST_KEYSTORE") ? signingConfigs.test : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
