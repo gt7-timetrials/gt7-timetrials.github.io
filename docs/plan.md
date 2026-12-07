@@ -233,6 +233,8 @@ Super License tests: keep it simple, and only take on what one person can look a
 
 ## Done
 
+- **GT7 Recorder** (#96, 7 December): the owner's own phone recorder app, not on Google Play, for recording
+  replays to update the time trials, daily races, licenses and Circuit Experience (the `android-recorder` release).
 - **Super License S-10** (Spa, partly wet): medal times and a gold run, so all ten tests are in.
 - **Easier to read** (#95, 23 November): a headline under the lap (the corner with most to gain and where in it,
   with See why); explanations (bars, colours, medal times) open on a first visit and folded after Got it; the corner

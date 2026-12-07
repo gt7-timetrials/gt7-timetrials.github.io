@@ -60,6 +60,13 @@ app, builds and keys are in `docs/android.md`.
   report success without updating the site; start the "Publish website" workflow again if so.
 - Never put model names or IDs in commits, pull requests or files.
 
+## Recordings from the owner's phone
+
+The owner can also record on the phone with **GT7 Recorder** (`android/recorder`, the `android-recorder` release; not
+on Google Play) and attach the saved `telemetry_YYYYMMDD_HHMMSS.csv` in a session. It's the laptop recorder's format:
+check it and add it exactly as below (one complete lap, no dropout, the car from its `car_code`, the world record
+time), then commit the data to main.
+
 ## Recording laps from the home laptop (when the owner is away)
 
 The daily update runs from the cloud agent only; a session on the owner's Windows laptop never schedules or repeats it.
