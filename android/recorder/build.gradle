@@ -18,14 +18,8 @@ android {
     }
 
     sourceSets {
-        main {
-            java {
-                srcDir "../app/src/main/java"
-                include "io/github/gt7timetrials/Recorder.java", "io/github/gt7timetrials/Telemetry.java",
-                        "io/github/gt7timetrials/Feed.java", "io/github/gt7timetrials/RecorderActivity.java",
-                        "io/github/gt7timetrials/RecordingService.java"
-            }
-        }
+        // the app's recorder code, copied in at build time (see copySharedRecorder)
+        main.java.srcDirs += "$buildDir/generated/shared/java"
     }
 
     signingConfigs {
@@ -53,3 +47,13 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 }
+
+// The app's recorder code (plain Java, no Android parts), shared unchanged: copied into this module's build before it
+// compiles, so a fix in android/app reaches both apps. (A source filter on the app's folder isn't respected by the
+// Android build, which would compile the whole app.)
+def sharedRecorder = ["Recorder.java", "Telemetry.java", "Feed.java"]
+tasks.register("copySharedRecorder", Copy) {
+    from("../app/src/main/java/io/github/gt7timetrials") { include sharedRecorder }
+    into "$buildDir/generated/shared/java/io/github/gt7timetrials"
+}
+tasks.named("preBuild") { dependsOn "copySharedRecorder" }

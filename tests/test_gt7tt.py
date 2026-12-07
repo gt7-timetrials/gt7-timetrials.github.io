@@ -519,11 +519,10 @@ fs.writeFileSync(process.argv[3], [`${c.loop} ${c.step}`, c.x.join(" "), c.z.joi
             self.assertIn('":recorder"', f.read())
         with open(os.path.join(root, "recorder", "build.gradle")) as f:
             gradle = f.read()
-        names = re.findall(r'"io/github/gt7timetrials/(\w+\.java)"', gradle)
-        self.assertIn("Recorder.java", names)
+        names = re.findall(r'"(\w+\.java)"', re.search(r"sharedRecorder = \[(.*?)\]", gradle).group(1))
+        self.assertEqual(sorted(names), ["Feed.java", "Recorder.java", "Telemetry.java"])
         for name in names:
-            here = [os.path.join(root, d, "src", "main", "java", "io", "github", "gt7timetrials", name) for d in ("app", "recorder")]
-            self.assertTrue(any(os.path.exists(p) for p in here), name)
+            self.assertTrue(os.path.exists(os.path.join(root, "app", "src", "main", "java", "io", "github", "gt7timetrials", name)), name)
 
     def test_records_a_lap_from_a_fake_playstation(self):
         out = os.path.join(self.tmp, "phone.csv")
