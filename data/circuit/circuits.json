@@ -177,6 +177,22 @@
    "gold": 203000,
    "silver": 207000,
    "bronze": 221000
+  },
+  {
+   "id": "circuit-de-barcelona-catalunya-gp-layout",
+   "track": "Circuit de Barcelona-Catalunya GP Layout",
+   "car": "Lamborghini Huracán GT3 '15",
+   "gold": 107000,
+   "silver": 109000,
+   "bronze": 116500
+  },
+  {
+   "id": "circuit-de-barcelona-catalunya-rallycross-layout",
+   "track": "Circuit de Barcelona-Catalunya Rallycross Layout",
+   "car": "Mitsubishi Lancer Evolution V GSR '98",
+   "gold": 51500,
+   "silver": 53100,
+   "bronze": 56600
   }
  ]
 }
