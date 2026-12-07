@@ -13,10 +13,18 @@ Super License tests: keep it simple, and only take on what one person can look a
          then the tab says they're coming.
    - [x] Live on 21 November (#92), with Nürburgring Nordschleife and Red Bull Ring. More tracks as the owner records
          them (straight to main, like reference laps).
-   - [x] 21 tracks by 5 December 2026, in the US, Canada, Brazil and Europe; more as the owner records them.
-   - [ ] Now there are plenty: the Play listing (owner, 5 December: it still reads like the first public listing;
-         give the daily races and Circuit Experience more weight), then the site's subtitle and description and the
-         About page.
+   - [x] 21 tracks by 5 December 2026, in the US, Canada, Brazil and Europe; 24 by 7 December (Le Mans and two
+         Barcelona layouts, recorded with GT7 Recorder); more as the owner records them.
+   - [ ] **Once the Circuit Experiences are recorded** (owner, 7 December), in this order, on beta:
+     1. **A simpler Time trials tab:** remove the "Gold target at the finish" box at the top of each event, and the
+        number of top drivers who have set a time. Most players don't need them.
+     2. **A simpler Past trials tab:** remove how the predictions did (the scorecard at the top). Most people who use
+        the app don't care about it.
+     3. **Move the Past trials tab after Circuit Experience**, so the tabs for driving (Time trials, Daily races,
+        Super License, Circuit Experience) come first.
+     4. **Then update the Google Play listing** (the English draft of 5 December gives daily races and Circuit
+        Experience more weight; it still reads like the first public listing), with its six translations, the site's
+        subtitle and description, and the About page.
 
 1. **Daily races** (live since 3 November 2026): each week's three races (A, B, C) with a reference lap each, to
    record or upload against; free car choice races are flagged, so a different car gets no warning.
