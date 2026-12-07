@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "gt7-timetrials"
-include ":app"
+include ":app", ":recorder"

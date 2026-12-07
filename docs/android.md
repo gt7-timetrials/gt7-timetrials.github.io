@@ -69,5 +69,14 @@ on every push to `main` and `beta` (`.github/workflows/tests.yml`).
   installs next to the Play app and shows the beta website. Pushes to `beta` that change `android/` put it on the
   `android-beta` release:
   https://github.com/gt7-timetrials/gt7-timetrials.github.io/releases/download/android-beta/gt7-timetrials-beta.apk
+**The owner's recorder app** ("GT7 Recorder", grey icon, app ID `io.github.gt7timetrials.recorder`, `android/recorder`,
+`gradle :recorder:assembleRelease`): not on Google Play. It records GT7's telemetry from the PlayStation on the same
+Wi-Fi, driving or a replay, like `tools/telemetry.py` on the laptop, on a plain screen: Start recording (the
+PlayStation's address is optional), the laps as they finish (replays and dropouts marked), Stop, Save to Downloads
+(`telemetry_YYYYMMDD_HHMMSS.csv`, the laptop recorder's format), Share. It keeps recording with the phone locked. It
+shares the app's recorder code (`Recorder`, `Telemetry`, `Feed`) unchanged, so a fix there reaches both. Pushes to
+`main` or `beta` that change `android/` put it on the `android-recorder` release:
+https://github.com/gt7-timetrials/gt7-timetrials.github.io/releases/download/android-recorder/gt7-recorder.apk
+
 - When the owner is happy, `beta` is merged into `main`: the main website changes for everyone, and app changes are
   ready as the Play `.aab` on the android-test release, uploaded to Play when the owner chooses.

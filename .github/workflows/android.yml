@@ -56,6 +56,19 @@ jobs:
           gh release create android-beta gt7-timetrials-beta.apk --prerelease --target "$GITHUB_SHA" \
             --title "Beta app (build ${GITHUB_RUN_NUMBER})" \
             --notes "Beta build from the beta branch (${GITHUB_SHA::7}): \"Time Trials beta\", with an orange icon. It installs next to the Google Play app and shows the beta website (https://gt7-timetrials.github.io/beta/). On your Android phone, download gt7-timetrials-beta.apk and open it to install."
+      # the owner's recorder app (android/recorder: record GT7's telemetry and save it, for the reference laps), not
+      # on Google Play: its APK on its own release page, from main or beta, whichever built last
+      - name: Build and publish the recorder app
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/beta'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gradle --no-daemon -p android :recorder:assembleRelease
+          cp android/recorder/build/outputs/apk/release/recorder-release.apk gt7-recorder.apk
+          gh release delete android-recorder --yes --cleanup-tag || true
+          gh release create android-recorder gt7-recorder.apk --prerelease --target "$GITHUB_SHA" \
+            --title "GT7 Recorder (build ${GITHUB_RUN_NUMBER})" \
+            --notes "The owner's recorder app from ${GITHUB_REF_NAME} (${GITHUB_SHA::7}): records GT7's telemetry from the PlayStation on the same Wi-Fi, driving or a replay, and saves it to Downloads as a CSV like the laptop recorder. Not on Google Play. On your Android phone, download gt7-recorder.apk and open it to install."
       # the Google Play app bundle, signed with the private upload key from the repository's secrets
       # (UPLOAD_KEYSTORE_BASE64 and UPLOAD_KEYSTORE_PASSWORD); skipped until they're set
       - name: Build the Google Play bundle

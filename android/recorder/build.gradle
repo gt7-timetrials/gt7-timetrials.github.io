@@ -1,0 +1,59 @@
+plugins {
+    id "com.android.application"
+}
+
+// The owner's recorder: GT7's telemetry recorded on the phone and saved to Downloads, like tools/telemetry.py on a
+// computer, for the reference laps, daily races and Circuit Experience runs. Not on Google Play: an APK on the
+// "android-recorder" release. It shares the app's recorder code (Recorder, Telemetry, Feed) unchanged.
+android {
+    namespace "io.github.gt7timetrials.recorder"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "io.github.gt7timetrials.recorder"
+        minSdk 29
+        targetSdk 36
+        versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1") as int)
+        versionName "0.1." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+    }
+
+    sourceSets {
+        // the app's recorder code, copied in at build time (see copySharedRecorder)
+        main.java.srcDirs += "$buildDir/generated/shared/java"
+    }
+
+    signingConfigs {
+        // the same private test key as the test and beta apps (GitHub Actions writes it from the secrets), so each
+        // build installs over the last; a build on a computer is signed with its debug key
+        if (System.getenv("TEST_KEYSTORE")) {
+            test {
+                storeFile file(System.getenv("TEST_KEYSTORE"))
+                storePassword System.getenv("TEST_KEYSTORE_PASSWORD")
+                keyAlias "test"
+                keyPassword System.getenv("TEST_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig System.getenv("TEST_KEYSTORE") ? signingConfigs.test : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// The app's recorder code (plain Java, no Android parts), shared unchanged: copied into this module's build before it
+// compiles, so a fix in android/app reaches both apps. (A source filter on the app's folder isn't respected by the
+// Android build, which would compile the whole app.)
+def sharedRecorder = ["Recorder.java", "Telemetry.java", "Feed.java"]
+tasks.register("copySharedRecorder", Copy) {
+    from("../app/src/main/java/io/github/gt7timetrials") { include sharedRecorder }
+    into "$buildDir/generated/shared/java/io/github/gt7timetrials"
+}
+tasks.named("preBuild") { dependsOn "copySharedRecorder" }
