@@ -3,23 +3,23 @@
   "races": [
     {
       "id": "A",
-      "track": "Sardegna - Road Track - A",
-      "car": "Toyota 2000GT '67",
+      "track": "Daytona Road Course",
+      "car": "MAZDA SPIRIT RACING ROADSTER 12R '25",
       "driver": "holl01"
     },
     {
       "id": "B",
-      "track": "SUGO International Racing Course",
-      "car": "Gr.3 cars",
-      "free_choice": true,
-      "driver": "G. Humbert"
-    },
-    {
-      "id": "C",
-      "track": "Autodrome Lago Maggiore - Full Course",
+      "track": "Autodrome Lago Maggiore - Full Course Reverse",
       "car": "Gr.4 cars",
       "free_choice": true,
       "driver": "L. Pobric"
+    },
+    {
+      "id": "C",
+      "track": "Yas Marina Circuit",
+      "car": "Gr.3 cars",
+      "free_choice": true,
+      "driver": "Monkis"
     }
   ]
 }

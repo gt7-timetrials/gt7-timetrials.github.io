@@ -360,6 +360,51 @@
       "added": "2026-11-20",
       "was": "data/reference_laps/telemetry_20261120_110742.csv",
       "note": "The world record when recorded. The event ended on 3 December with L-Shooter_RB26's 1:21.373 as the final record."
+    },
+    {
+      "file": "daily/2026-11-30_A_sardegna-road-a_holl01_2-14.854.csv",
+      "kind": "daily race",
+      "race": "A",
+      "track": "Sardegna - Road Track - A",
+      "car": "Toyota 2000GT '67",
+      "driver": "holl01",
+      "lap_ms": 134854,
+      "lap": "2:14.854",
+      "event_start": "2026-11-30",
+      "event_end": "2026-12-07",
+      "added": "2026-11-30",
+      "was": "data/daily/laps/A.csv",
+      "note": "Week of 30 November, race A (Toyota 2000GT '67)."
+    },
+    {
+      "file": "daily/2026-11-30_B_sugo_G-Humbert_1-16.447.csv",
+      "kind": "daily race",
+      "race": "B",
+      "track": "SUGO International Racing Course",
+      "car": "Subaru BRZ GT300 '21",
+      "driver": "G. Humbert",
+      "lap_ms": 76447,
+      "lap": "1:16.447",
+      "event_start": "2026-11-30",
+      "event_end": "2026-12-07",
+      "added": "2026-11-30",
+      "was": "data/daily/laps/B.csv",
+      "note": "Week of 30 November, race B (Gr.3 cars, free choice)."
+    },
+    {
+      "file": "daily/2026-11-30_C_lago-maggiore_L-Pobric_2-03.936.csv",
+      "kind": "daily race",
+      "race": "C",
+      "track": "Autodrome Lago Maggiore - Full Course",
+      "car": "Lamborghini Huracán Gr.4",
+      "driver": "L. Pobric",
+      "lap_ms": 123936,
+      "lap": "2:03.936",
+      "event_start": "2026-11-30",
+      "event_end": "2026-12-07",
+      "added": "2026-11-30",
+      "was": "data/daily/laps/C.csv",
+      "note": "Week of 30 November, race C (Gr.4 cars, free choice)."
     }
   ]
 }
