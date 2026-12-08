@@ -343,6 +343,11 @@ Kept short; the details are in the pull requests and the git history.
 
 ## Regular jobs
 
+- **Once a year** (owner, 8 December 2026; first in December 2027): update the prediction and the top drivers list.
+  Run the backtest (`python -m gt7tt backtest`) on the year's finished events to check the prediction still holds
+  (its typical error on About: 0.16% after day 1, 0.12% after day 3, 0.08% after day 7) and adjust it if not; review
+  the top-rated drivers it counts (the strongest time trial drivers change over a year) and the Top drivers tab; and
+  update the numbers quoted on the About page.
 - **Tests** run on GitHub on every push to `main` and `beta` (the Tests workflow); a red one means don't merge.
   Reviewed with the owner on 8 November (#82), and filled in where they were thin: Record on this phone on every kind
   of card (time trial, daily race, Super License) in the apps testers have; the audio cues checkboxes turning on and
