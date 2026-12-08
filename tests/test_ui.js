@@ -175,6 +175,14 @@ function standIn({ withCues, csv }) {
     await p.goto(url + "#current");
     await p.locator("#current-list .stat").first().waitFor();
     assert.strictEqual(await p.locator("form.checker").count(), 0, "no Check my time");
+    // a simpler card: no gold target box, no top-rated drivers count, no projected entrants
+    const card = await p.locator("#current-list article.event").first().innerText();
+    assert.ok(!/Gold target at the finish|Top-rated drivers|projected final/.test(card), "the time trial card without the removed details");
+    assert.match(card, /Entrants so far[\s\S]*Course difficulty/);
+    // Past trials: no prediction scorecard, and its tab after Circuit Experience
+    assert.strictEqual(await p.locator("#scorecard").count(), 0, "no prediction scorecard");
+    const tabs = await p.locator("nav a").evaluateAll(as => as.map(a => a.dataset.tab));
+    assert.strictEqual(tabs.indexOf("past"), tabs.indexOf("circuits") + 1, `Past trials after Circuit Experience: ${tabs}`);
     const rating = await p.locator('#current-list .stat:has(.label:text("Course difficulty")) .value').allInnerTexts();
     const days = await p.evaluate(() => fetch("data.json").then(r => r.json()).then(d => d.current.map(e => e.days_elapsed)));
     assert.ok(rating.length && rating.every((r, i) => (days[i] < 2 ? r === "TBD" : ["Easy", "Medium", "Hard", "V.hard"].includes(r))),

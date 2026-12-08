@@ -25,8 +25,6 @@ const I18N_JA = {
     "読み込み中…",
   "Compare your laps in this week's daily races with a fast lap, corner by corner. <span>Record your laps with the free recorder for <a>Windows</a> or <a>Mac</a> (or the <a>Python script</a>; <a>how to record</a>), then upload the file under the race. Your file stays on your device.</span><span>Tap Record on this phone under a race, or upload a recording.</span>":
     "今週のデイリーレースの自分のラップを、速いラップとコーナーごとに比較できます。<span>無料のレコーダー（<a>Windows</a> 版・<a>Mac</a> 版、または <a>Python スクリプト</a>、<a>記録方法</a>）で走行を記録し、レースの下からファイルをアップロードしてください。ファイルはお使いの端末から外に出ません。</span><span>レースの下の「このスマホで記録」をタップするか、記録ファイルをアップロードしてください。</span>",
-  "Prediction scorecard":
-    "予想の成績",
   "Past time trials":
     "過去のタイムトライアル",
   "Filter by track, car or driver":
@@ -67,8 +65,6 @@ const I18N_JA = {
     "<b>タイムトライアル</b>: 開催中のタイムトライアル。ゴールド・シルバー・ブロンズのタイムが最終的にどこに落ち着くかの予想と、比較用のリファレンスラップ（ドライバー名付きの上位ラップ）。",
   "<b>Daily races</b>: a fast lap for each of this week's daily races, to compare your laps with.":
     "<b>デイリーレース</b>: 今週の各デイリーレースの速いラップ。自分のラップと比較できます。",
-  "<b>Past trials</b>: how earlier time trials finished, and how close the predictions were.":
-    "<b>過去のTT</b>: これまでのタイムトライアルの結果と、予想がどれだけ当たったか。",
   "<b>Super License</b>: a gold-medal run for each test, to compare your runs with.":
     "<b>スーパーライセンス</b>: 各テストのゴールドメダルの走り。自分の走りと比較できます。",
   "<b>Top drivers</b>: the most consistently fast time trial drivers.":
@@ -189,16 +185,6 @@ const I18N_JA = {
     "下ほど速い · 横軸はイベントの日数",
   "No time trials are running right now.":
     "現在開催中のタイムトライアルはありません。",
-  "projected final {n}":
-    "最終予想 {n}",
-  "Gold target at the finish":
-    "終了時のゴールド目標",
-  "Aim for <b>{safe}</b> to be safe · gold today is {now}":
-    "安全には <b>{safe}</b> を目指しましょう · 現在のゴールドは {now}",
-  "Gold today":
-    "現在のゴールド",
-  "Not enough history yet to predict the finish.":
-    "終了時を予想できるだけの履歴がまだありません。",
   "special event":
     "特別イベント",
   "Your choice of car · record in the {car}":
@@ -217,12 +203,6 @@ const I18N_JA = {
     "トップ100が落ち着く {day}日目から評価 · 現在 100位は {pct}% 差",
   "100th place {pct}% behind the record":
     "100位は記録から {pct}% 差",
-  "Top-rated drivers who've set a time":
-    "タイムを出した上位評価ドライバー",
-  "{n} of {total}":
-    "{total}人中 {n}人",
-  "fewer means more time likely to come off":
-    "少ないほどタイムがまだ縮む可能性が高い",
   "Your file stays on your device.":
     "ファイルはお使いの端末から外に出ません。",
   "Tap Record on this phone and drive as many laps as you like: there's no need to restart between them. Then tap Stop and compare":
@@ -559,22 +539,6 @@ const I18N_JA = {
     "{who} のラインを隠す",
   "Couldn't save the file.":
     "ファイルを保存できませんでした。",
-  "Predictions started on 24 Oct 2026. The first results will appear here after the current events finish{first}.":
-    "予想は2026年10月24日に始まりました。最初の結果は、現在のイベントが終了するとここに表示されます{first}。",
-  "(first one {when})":
-    "（最初は {when}）",
-  "Event":
-    "イベント",
-  "Actual gold":
-    "実際のゴールド",
-  "Predicted day 1":
-    "予想 1日目",
-  "Day 3":
-    "3日目",
-  "Day 7":
-    "7日目",
-  "Green means the actual gold time landed inside the predicted range.":
-    "緑は、実際のゴールドタイムが予想範囲内に収まったことを示します。",
   "Track":
     "コース",
   "Record":
@@ -927,6 +891,8 @@ const I18N_JA = {
     "ほかのアドバイス（{n}）",
   "Pedals along both lines":
     "両方のラインに沿ったペダル",
+  "<b>Past trials</b>: how earlier time trials finished.":
+    "<b>過去のTT</b>: これまでのタイムトライアルの結果。",
 };
 (globalThis.I18N_TABLES ||= {}).ja = I18N_JA;
 if (typeof module !== "undefined") module.exports = I18N_JA;

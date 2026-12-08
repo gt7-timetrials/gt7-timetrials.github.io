@@ -25,8 +25,6 @@ const I18N_DE = {
     "Lädt…",
   "Compare your laps in this week's daily races with a fast lap, corner by corner. <span>Record your laps with the free recorder for <a>Windows</a> or <a>Mac</a> (or the <a>Python script</a>; <a>how to record</a>), then upload the file under the race. Your file stays on your device.</span><span>Tap Record on this phone under a race, or upload a recording.</span>":
     "Vergleiche deine Runden in den Täglichen Rennen dieser Woche mit einer schnellen Runde, Kurve für Kurve. <span>Nimm deine Runden mit dem kostenlosen Recorder für <a>Windows</a> oder <a>Mac</a> auf (oder mit dem <a>Python-Skript</a>; <a>so nimmst du auf</a>) und lade die Datei unter dem Rennen hoch. Deine Datei bleibt auf deinem Gerät.</span><span>Tippe unter einem Rennen auf „Mit dem Handy aufnehmen“ oder lade eine Aufnahme hoch.</span>",
-  "Prediction scorecard":
-    "Prognose-Bilanz",
   "Past time trials":
     "Frühere Zeitrennen",
   "Filter by track, car or driver":
@@ -67,8 +65,6 @@ const I18N_DE = {
     "<b>Zeitrennen</b>: die laufenden Zeitrennen, mit den voraussichtlichen Gold-, Silber- und Bronzezeiten am Ende und einer Referenzrunde (eine Top-Runde, mit dem Namen ihres Fahrers), mit der du deine Runden vergleichen kannst.",
   "<b>Daily races</b>: a fast lap for each of this week's daily races, to compare your laps with.":
     "<b>Tägliche Rennen</b>: eine schnelle Runde für jedes Tägliche Rennen dieser Woche, mit der du deine Runden vergleichen kannst.",
-  "<b>Past trials</b>: how earlier time trials finished, and how close the predictions were.":
-    "<b>Frühere Rennen</b>: wie frühere Zeitrennen ausgegangen sind und wie genau die Prognosen waren.",
   "<b>Super License</b>: a gold-medal run for each test, to compare your runs with.":
     "<b>Super-Lizenz</b>: ein Goldmedaillen-Versuch für jede Prüfung, mit dem du deine Versuche vergleichen kannst.",
   "<b>Top drivers</b>: the most consistently fast time trial drivers.":
@@ -189,16 +185,6 @@ const I18N_DE = {
     "Weiter unten ist schneller · unten: Tag des Events",
   "No time trials are running right now.":
     "Gerade laufen keine Zeitrennen.",
-  "projected final {n}":
-    "Prognose Ende {n}",
-  "Gold target at the finish":
-    "Gold-Ziel am Ende",
-  "Aim for <b>{safe}</b> to be safe · gold today is {now}":
-    "Ziel: <b>{safe}</b>, um sicherzugehen · Gold heute: {now}",
-  "Gold today":
-    "Gold heute",
-  "Not enough history yet to predict the finish.":
-    "Noch nicht genug Daten, um das Ende vorherzusagen.",
   "special event":
     "Sonderevent",
   "Your choice of car · record in the {car}":
@@ -217,12 +203,6 @@ const I18N_DE = {
     "eingestuft ab Tag {day}, wenn sich die Top 100 eingependelt haben · Platz 100 liegt jetzt {pct} % zurück",
   "100th place {pct}% behind the record":
     "Platz 100 {pct} % hinter dem Rekord",
-  "Top-rated drivers who've set a time":
-    "Bestbewertete Fahrer mit Zeit",
-  "{n} of {total}":
-    "{n} von {total}",
-  "fewer means more time likely to come off":
-    "je weniger, desto mehr fällt die Zeit wohl noch",
   "Your file stays on your device.":
     "Deine Datei bleibt auf deinem Gerät.",
   "Tap Record on this phone and drive as many laps as you like: there's no need to restart between them. Then tap Stop and compare":
@@ -559,22 +539,6 @@ const I18N_DE = {
     "Linie ausblenden: {who}",
   "Couldn't save the file.":
     "Die Datei konnte nicht gespeichert werden.",
-  "Predictions started on 24 Oct 2026. The first results will appear here after the current events finish{first}.":
-    "Die Prognosen starteten am 24. Okt. 2026. Die ersten Ergebnisse erscheinen hier, wenn die aktuellen Events enden{first}.",
-  "(first one {when})":
-    "(das erste am {when})",
-  "Event":
-    "Event",
-  "Actual gold":
-    "Tatsächliches Gold",
-  "Predicted day 1":
-    "Prognose Tag 1",
-  "Day 3":
-    "Tag 3",
-  "Day 7":
-    "Tag 7",
-  "Green means the actual gold time landed inside the predicted range.":
-    "Grün bedeutet, dass die tatsächliche Goldzeit in der prognostizierten Spanne lag.",
   "Track":
     "Strecke",
   "Record":
@@ -927,6 +891,8 @@ const I18N_DE = {
     "Weitere Tipps ({n})",
   "Pedals along both lines":
     "Pedale entlang beider Linien",
+  "<b>Past trials</b>: how earlier time trials finished.":
+    "<b>Frühere Rennen</b>: wie frühere Zeitrennen ausgegangen sind.",
 };
 (globalThis.I18N_TABLES ||= {}).de = I18N_DE;
 if (typeof module !== "undefined") module.exports = I18N_DE;

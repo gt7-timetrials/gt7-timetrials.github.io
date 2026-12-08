@@ -144,15 +144,6 @@ function renderCurrent() {
   }
   el.innerHTML = DATA.current.map((e, i) => {
     const total = e.days_elapsed + e.days_left;
-    const p = e.predicted;
-    const pr = e.entrants_projection;
-    const entrantsNote = pr ? tr("projected final {n}", { n: num(pr.projected) }) : "";
-    const headline = p
-      ? `<div class="headline"><div class="label">${tr("Gold target at the finish")}</div>
-          <div class="big">${fmt(p.gold_ms)}</div>
-          <div>${tr("Aim for <b>{safe}</b> to be safe · gold today is {now}", { safe: fmt(p.gold_fast_ms), now: fmt(e.gold_now_ms) })}</div></div>`
-      : `<div class="headline"><div class="label">${tr("Gold today")}</div><div class="big">${fmt(e.gold_now_ms)}</div>
-          <div>${tr("Not enough history yet to predict the finish.")}</div></div>`;
     return `<article class="event">
       <div class="event-head">
         <div><h2><span translate="no">${esc(e.track)}</span>${e.regular_event ? "" : `<span class="tag">${tr("special event")}</span>`}</h2>
@@ -161,16 +152,13 @@ function renderCurrent() {
       </div>
       <div class="meta">${countdown(e.ends)} · ${tr("ends {when} · day {day} of {days}", { when: localTime(e.ends), day: e.days_elapsed.toFixed(1), days: Math.round(total) })}</div>
       <div class="progress"><div style="width:${Math.min(100, (100 * e.days_elapsed) / total)}%"></div></div>
-      ${headline}
       ${targets(e)}
       <div class="stats">
         ${stat(tr("World record"), fmt(e.wr_ms), gameName(e.wr_holder))}
-        ${stat(tr("Entrants so far"), num(e.entrants), entrantsNote)}
+        ${stat(tr("Entrants so far"), num(e.entrants))}
         ${e.days_elapsed < RATE_FROM_DAY
           ? stat(tr("Course difficulty"), tr("TBD"), tr("rated from day {day}, once the top 100 settles · 100th place {pct}% behind now", { day: RATE_FROM_DAY, pct: e.top100_spread_pct.toFixed(2) }))
           : stat(tr("Course difficulty"), difficulty(e.top100_spread_pct), tr("100th place {pct}% behind the record", { pct: e.top100_spread_pct.toFixed(2) }))}
-        ${stat(tr("Top-rated drivers who've set a time"), tr("{n} of {total}", { n: e.strong_drivers_posted.length, total: e.strong_drivers_total }),
-               tr("fewer means more time likely to come off"))}
       </div>
       ${chart(e)}
       ${coachSection(e, i)}
@@ -941,25 +929,6 @@ function redrawCharts() {
   document.querySelectorAll("#current-list figure.chart").forEach((fig, i) => (fig.outerHTML = chart(DATA.current[i])));
 }
 
-function renderScorecard() {
-  const el = document.getElementById("scorecard");
-  const rows = DATA.scorecard;
-  if (!rows.length) {
-    const next = DATA.current.map(e => e.ends).sort()[0];
-    el.innerHTML = `<p class="muted">${tr(`Predictions started on 24 Oct 2026. The first results will appear here after the
-      current events finish{first}.`, { first: next ? " " + tr("(first one {when})", { when: localTime(next) }) : "" })}</p>`;
-    return;
-  }
-  const cell = c => c ? `${fmt(c.gold_ms)} <span class="${c.in_range ? "ok" : "miss"}">${c.error_pct > 0 ? "+" : ""}${c.error_pct.toFixed(2)}%</span>` : "—";
-  el.innerHTML = `<div class="table-scroll"><table><thead><tr><th>${tr("Event")}</th><th class="num">${tr("Actual gold")}</th>
-      <th class="num">${tr("Predicted day 1")}</th><th class="num">${tr("Day 3")}</th><th class="num">${tr("Day 7")}</th></tr></thead><tbody>
-      ${rows.map(r => `<tr><td><a href="#past/${r.event_id}" translate="no">${esc(r.track)}</a></td><td class="num">${fmt(r.actual_gold_ms)}</td>
-        <td class="num">${cell(r.predictions[1])}</td><td class="num">${cell(r.predictions[3])}</td>
-        <td class="num">${cell(r.predictions[7])}</td></tr>`).join("")}
-      </tbody></table></div>
-    <p class="hint">${tr("Green means the actual gold time landed inside the predicted range.")}</p>`;
-}
-
 function renderPast() {
   const list = document.getElementById("past-list");
   const more = document.getElementById("past-more");
@@ -1102,7 +1071,6 @@ fetch("data.json")
     DATA = data;
     SPREADS = data.past.map(p => p.top100_spread_pct).sort((a, b) => a - b);
     renderCurrent();
-    renderScorecard();
     renderPast();
     renderDrivers();
     fetch("daily.json").then(r => r.json()).then(d => { DAILY = d; renderDaily(); })
