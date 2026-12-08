@@ -26,8 +26,6 @@ const I18N_ES = {
     "Cargando…",
   "Compare your laps in this week's daily races with a fast lap, corner by corner. <span>Record your laps with the free recorder for <a>Windows</a> or <a>Mac</a> (or the <a>Python script</a>; <a>how to record</a>), then upload the file under the race. Your file stays on your device.</span><span>Tap Record on this phone under a race, or upload a recording.</span>":
     "Compara tus vueltas en las carreras diarias de esta semana con una vuelta rápida, curva a curva. <span>Graba tus vueltas con el grabador gratuito para <a>Windows</a> o <a>Mac</a> (o el <a>script de Python</a>; <a>cómo grabar</a>) y sube el archivo debajo de la carrera. El archivo no sale de tu dispositivo.</span><span>Toca Grabar en este móvil debajo de una carrera, o sube una grabación.</span>",
-  "Prediction scorecard":
-    "Resultados de las predicciones",
   "Past time trials":
     "Contrarrelojes pasadas",
   "Filter by track, car or driver":
@@ -68,8 +66,6 @@ const I18N_ES = {
     "<b>Contrarrelojes</b>: las contrarrelojes en curso, con dónde es probable que acaben los tiempos de oro, plata y bronce, y una vuelta de referencia (una de las mejores vueltas, con el nombre de su piloto) para comparar tus vueltas.",
   "<b>Daily races</b>: a fast lap for each of this week's daily races, to compare your laps with.":
     "<b>Carreras diarias</b>: una vuelta rápida para cada carrera diaria de esta semana, para comparar tus vueltas.",
-  "<b>Past trials</b>: how earlier time trials finished, and how close the predictions were.":
-    "<b>Contrarrelojes pasadas</b>: cómo terminaron las contrarrelojes anteriores y cuánto se acercaron las predicciones.",
   "<b>Super License</b>: a gold-medal run for each test, to compare your runs with.":
     "<b>Superlicencia</b>: un intento de medalla de oro para cada prueba, para comparar tus intentos.",
   "<b>Top drivers</b>: the most consistently fast time trial drivers.":
@@ -190,16 +186,6 @@ const I18N_ES = {
     "Más abajo es más rápido · día de la prueba en el eje inferior",
   "No time trials are running right now.":
     "Ahora mismo no hay contrarrelojes en curso.",
-  "projected final {n}":
-    "previsión final {n}",
-  "Gold target at the finish":
-    "Objetivo de oro al final",
-  "Aim for <b>{safe}</b> to be safe · gold today is {now}":
-    "Apunta a <b>{safe}</b> para ir sobre seguro · el oro hoy es {now}",
-  "Gold today":
-    "Oro hoy",
-  "Not enough history yet to predict the finish.":
-    "Aún no hay suficiente historial para predecir el final.",
   "special event":
     "evento especial",
   "Your choice of car · record in the {car}":
@@ -218,12 +204,6 @@ const I18N_ES = {
     "se valora desde el día {day}, cuando se asiente el top 100 · el puesto 100 va ahora a un {pct}%",
   "100th place {pct}% behind the record":
     "el puesto 100 a un {pct}% del récord",
-  "Top-rated drivers who've set a time":
-    "Pilotos mejor valorados que ya tienen tiempo",
-  "{n} of {total}":
-    "{n} de {total}",
-  "fewer means more time likely to come off":
-    "cuantos menos, más es probable que baje el tiempo",
   "Your file stays on your device.":
     "El archivo no sale de tu dispositivo.",
   "Tap Record on this phone and drive as many laps as you like: there's no need to restart between them. Then tap Stop and compare":
@@ -560,22 +540,6 @@ const I18N_ES = {
     "Ocultar la trazada de {who}",
   "Couldn't save the file.":
     "No se ha podido guardar el archivo.",
-  "Predictions started on 24 Oct 2026. The first results will appear here after the current events finish{first}.":
-    "Las predicciones empezaron el 24 de octubre de 2026. Los primeros resultados aparecerán aquí cuando terminen las pruebas actuales{first}.",
-  "(first one {when})":
-    "(la primera, el {when})",
-  "Event":
-    "Prueba",
-  "Actual gold":
-    "Oro real",
-  "Predicted day 1":
-    "Previsto día 1",
-  "Day 3":
-    "Día 3",
-  "Day 7":
-    "Día 7",
-  "Green means the actual gold time landed inside the predicted range.":
-    "Verde significa que el tiempo de oro real quedó dentro del margen previsto.",
   "Track":
     "Circuito",
   "Record":
@@ -928,6 +892,8 @@ const I18N_ES = {
     "Más consejos ({n})",
   "Pedals along both lines":
     "Pedales a lo largo de las dos trazadas",
+  "<b>Past trials</b>: how earlier time trials finished.":
+    "<b>Contrarrelojes pasadas</b>: cómo terminaron las contrarrelojes anteriores.",
 };
 (globalThis.I18N_TABLES ||= {}).es = I18N_ES;
 if (typeof module !== "undefined") module.exports = I18N_ES;

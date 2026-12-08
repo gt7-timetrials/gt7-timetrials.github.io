@@ -25,8 +25,6 @@ const I18N_ZH = {
     "加载中…",
   "Compare your laps in this week's daily races with a fast lap, corner by corner. <span>Record your laps with the free recorder for <a>Windows</a> or <a>Mac</a> (or the <a>Python script</a>; <a>how to record</a>), then upload the file under the race. Your file stays on your device.</span><span>Tap Record on this phone under a race, or upload a recording.</span>":
     "将你在本周每日赛事中的圈速与一个快速圈逐弯对比。<span>用免费的记录器（<a>Windows</a> 或 <a>Mac</a> 版，或 <a>Python 脚本</a>；<a>记录方法</a>）记录你的圈速，然后在对应赛事下上传文件。文件只保存在你的设备上。</span><span>在赛事下点击“用本机记录”，或上传一份记录。</span>",
-  "Prediction scorecard":
-    "预测成绩单",
   "Past time trials":
     "往期计时赛",
   "Filter by track, car or driver":
@@ -67,8 +65,6 @@ const I18N_ZH = {
     "<b>计时赛</b>：正在进行的计时赛，金、银、铜牌时间可能的最终位置，以及一个参考圈（一位顶尖车手的圈速，标明车手名字），用于与你的圈速对比。",
   "<b>Daily races</b>: a fast lap for each of this week's daily races, to compare your laps with.":
     "<b>每日赛事</b>：本周每场每日赛事的一个快速圈，用于与你的圈速对比。",
-  "<b>Past trials</b>: how earlier time trials finished, and how close the predictions were.":
-    "<b>往期计时赛</b>：以往计时赛的最终结果，以及预测有多准。",
   "<b>Super License</b>: a gold-medal run for each test, to compare your runs with.":
     "<b>超级驾照</b>：每项测试的一次金牌成绩，用于与你的成绩对比。",
   "<b>Top drivers</b>: the most consistently fast time trial drivers.":
@@ -189,16 +185,6 @@ const I18N_ZH = {
     "越低越快 · 横轴为赛事天数",
   "No time trials are running right now.":
     "目前没有正在进行的计时赛。",
-  "projected final {n}":
-    "预计最终 {n}",
-  "Gold target at the finish":
-    "结束时的金牌目标",
-  "Aim for <b>{safe}</b> to be safe · gold today is {now}":
-    "目标 <b>{safe}</b> 比较稳妥 · 今日金牌 {now}",
-  "Gold today":
-    "今日金牌",
-  "Not enough history yet to predict the finish.":
-    "历史数据还不足以预测最终结果。",
   "special event":
     "特别赛事",
   "Your choice of car · record in the {car}":
@@ -217,12 +203,6 @@ const I18N_ZH = {
     "从第 {day} 天起评级，待前 100 名稳定后 · 目前第 100 名落后 {pct}%",
   "100th place {pct}% behind the record":
     "第 100 名落后纪录 {pct}%",
-  "Top-rated drivers who've set a time":
-    "已录入成绩的高评级车手",
-  "{n} of {total}":
-    "{n} / {total}",
-  "fewer means more time likely to come off":
-    "越少意味着时间可能还会下降更多",
   "Your file stays on your device.":
     "文件只保存在你的设备上。",
   "Tap Record on this phone and drive as many laps as you like: there's no need to restart between them. Then tap Stop and compare":
@@ -559,22 +539,6 @@ const I18N_ZH = {
     "隐藏{who}的走线",
   "Couldn't save the file.":
     "无法保存文件。",
-  "Predictions started on 24 Oct 2026. The first results will appear here after the current events finish{first}.":
-    "预测从 2026 年 10 月 24 日开始。首批结果将在当前赛事结束后显示在这里{first}。",
-  "(first one {when})":
-    "（最早 {when}）",
-  "Event":
-    "赛事",
-  "Actual gold":
-    "实际金牌",
-  "Predicted day 1":
-    "第 1 天预测",
-  "Day 3":
-    "第 3 天",
-  "Day 7":
-    "第 7 天",
-  "Green means the actual gold time landed inside the predicted range.":
-    "绿色表示实际金牌时间落在预测范围内。",
   "Track":
     "赛道",
   "Record":
@@ -927,6 +891,8 @@ const I18N_ZH = {
     "更多建议（{n}）",
   "Pedals along both lines":
     "两条走线上的踏板",
+  "<b>Past trials</b>: how earlier time trials finished.":
+    "<b>往期计时赛</b>：以往计时赛的最终结果。",
 };
 (globalThis.I18N_TABLES ||= {}).zh = I18N_ZH;
 if (typeof module !== "undefined") module.exports = I18N_ZH;

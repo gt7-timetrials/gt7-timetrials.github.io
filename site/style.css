@@ -104,9 +104,6 @@ footer { padding: 0 16px 30px; font-size: 0.85rem; }
   .event-head { flex-direction: column; gap: 2px; }
   .official { padding-top: 0; }
 }
-.headline { border: 2px solid var(--gold); border-radius: 10px; padding: 12px 14px; background: var(--gold-band); margin-bottom: 12px; }
-.headline .label { font-size: 0.8rem; color: var(--muted); }
-.headline .big { font-size: 2rem; font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; line-height: 1.2; }
 .more { padding: 8px 14px; border-radius: 8px; border: 0; background: var(--accent); color: #fff;
   font: inherit; font-weight: 600; cursor: pointer; }
 table.targets { width: auto; min-width: min(100%, 520px); margin: 4px 0 2px; }
