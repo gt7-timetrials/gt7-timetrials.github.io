@@ -15,14 +15,11 @@ Super License tests: keep it simple, and only take on what one person can look a
          them (straight to main, like reference laps).
    - [x] 21 tracks by 5 December 2026, in the US, Canada, Brazil and Europe; 24 by 7 December (Le Mans and two
          Barcelona layouts, recorded with GT7 Recorder); more as the owner records them.
-   - [ ] **Once the Circuit Experiences are recorded** (owner, 7 December), in this order, on beta:
-     1. **A simpler Time trials tab:** remove the "Gold target at the finish" box at the top of each event, and the
-        number of top drivers who have set a time. Most players don't need them.
-     2. **A simpler Past trials tab:** remove how the predictions did (the scorecard at the top). Most people who use
-        the app don't care about it.
-     3. **Move the Past trials tab after Circuit Experience**, so the tabs for driving (Time trials, Daily races,
-        Super License, Circuit Experience) come first.
-     4. **Then update the Google Play listing** (the English draft of 5 December gives daily races and Circuit
+   - [x] **Simpler Time trials and Past trials** (live 8 December, #97): no "Gold target at the finish" box, no
+         count of top-rated drivers who have set a time, no projected final entrants; no prediction scorecard on Past
+         trials, whose tab now comes after Circuit Experience. Kept, by the owner's choice: the medal table with Safe
+         target, the gold-over-time chart, and the past trials list as it was. The predictions still run (At finish).
+   - [ ] **Next: update the Google Play listing** (the English draft of 5 December gives daily races and Circuit
         Experience more weight; it still reads like the first public listing), with its six translations, the site's
         subtitle and description, and the About page.
 
