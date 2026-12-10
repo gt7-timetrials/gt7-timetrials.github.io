@@ -328,6 +328,10 @@ Kept short; the details are in the pull requests and the git history.
   (menus change with game updates) and needs an always-on computer and PlayStation; check Sony's terms first.
   Smaller steps that could come sooner: the daily job reminding the owner when a new time trial has no reference
   lap yet, and removing ended events' reference laps and last week's daily races by itself.
+- **Drift trials** (owner, 10 December): GT7's online drift events (scored in points, not timed; the first was
+  Tsukuba in the Toyota GR86 Drift Car '24, event 15504) are left out of the website for now, because there's no
+  logic yet for commenting on a drift run. Adding them would need: a points board instead of lap times, no gold-time
+  prediction, and advice built on what scores in a drift (angle, speed, line) rather than lap time.
 - **A shareable result card**: one image (track, lap against the reference, the corners to work on) for Reddit or
   Discord.
 
