@@ -86,6 +86,12 @@ class Event:
         return self.start <= at <= self.end
 
 
+def is_drift(params):
+    """An online drift event (scored, not timed), not a time trial."""
+    return (str(params.get("event", {}).get("event_title_key", "")).startswith("OnlineDrift")
+            or str(params.get("online", {}).get("ranking_id", "")).startswith("p_st_"))
+
+
 class Store:
     def __init__(self, root=DATA):
         self.root = root
@@ -97,8 +103,10 @@ class Store:
 
     # events
     def events(self):
+        """The time trials. GT7's online drift events come in the same list but are scored, not timed (their
+        leaderboard is a score, with an event title starting OnlineDrift): they're left out everywhere."""
         raw = load_json(os.path.join(self.root, "events.json"), {})
-        return {int(k): Event(int(k), v) for k, v in raw.items()}
+        return {int(k): Event(int(k), v) for k, v in raw.items() if not is_drift(v)}
 
     def save_events(self, params_by_id):
         path = os.path.join(self.root, "events.json")

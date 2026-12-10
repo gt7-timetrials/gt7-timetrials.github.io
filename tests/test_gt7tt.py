@@ -215,6 +215,15 @@ class SiteTest(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(out, "circuit", "fuji.json")))
             self.assertEqual(site.circuit_experiences(Store(os.path.join(d, "none")), out), {"circuits": []})
 
+    def test_drift_events_are_not_time_trials(self):
+        """GT7's online drift events (scored, not timed) are left out: never shown as a time trial or used to predict."""
+        with tempfile.TemporaryDirectory() as d:
+            ta = {"event": {"event_title_key": "OnlineTA_General_Title"}, "online": {"ranking_id": "p_rt_1015493_001"}}
+            drift = {"event": {"event_title_key": "OnlineDrift_General_Title"}, "online": {"ranking_id": "p_st_1015504_001"}}
+            with open(os.path.join(d, "events.json"), "w") as f:
+                json.dump({"15493": ta, "15504": drift}, f)
+            self.assertEqual(list(Store(d).events()), [15493])
+
     def test_names_prefer_official_list(self):
         store = Store()  # real data/ref
         self.assertEqual(store.course(1340)[0], "SUGO International Racing Course")
