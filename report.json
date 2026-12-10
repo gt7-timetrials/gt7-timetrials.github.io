@@ -1,91 +1,14 @@
 {
- "generated_at": "2026-12-09T21:37:53.941605+00:00",
- "history_events": 208,
- "snapshot_events": 6,
+ "generated_at": "2026-12-10T11:54:18.363692+00:00",
+ "history_events": 210,
+ "snapshot_events": 8,
  "historical_entrants": {
-  "median": 162455,
-  "p10": 127585,
-  "p90": 195941,
-  "events": 208
+  "median": 161980,
+  "p10": 125385,
+  "p90": 195897,
+  "events": 210
  },
  "events": [
-  {
-   "event_id": 15448,
-   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15448/",
-   "track": "Yas Marina Circuit",
-   "category": "unknown",
-   "car": "Peugeot L750R HYbrid Vision Gran Turismo, 2017",
-   "starts": "2026-11-26T18:00:00+11:00",
-   "ends": "2026-12-10T17:59:59+11:00",
-   "days_elapsed": 13.6,
-   "days_left": 0.4,
-   "entrants": 113907,
-   "entrants_projection": {
-    "projected": 115050,
-    "low": 114934,
-    "high": 115107,
-    "events": 6
-   },
-   "wr_ms": 96644,
-   "wr_holder": "gyalog_kakukk123",
-   "gold_now_ms": 99543,
-   "top100_spread_pct": 1.364,
-   "strong_drivers_posted": [],
-   "strong_drivers_total": 25,
-   "regular_event": true,
-   "predicted": {
-    "final_wr_ms": 96565,
-    "gold_ms": 99461,
-    "gold_fast_ms": 99379,
-    "gold_slow_ms": 99516,
-    "final_wr_fast_ms": 96485,
-    "final_wr_slow_ms": 96618,
-    "method": "history: time elapsed + top drivers + top-100 spread"
-   }
-  },
-  {
-   "event_id": 15450,
-   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15450/",
-   "track": "Fuji International Speedway",
-   "category": "circuit",
-   "car": "Ferrari 296 GT3 '23",
-   "starts": "2026-11-26T18:00:00+11:00",
-   "ends": "2026-12-10T17:59:59+11:00",
-   "days_elapsed": 13.6,
-   "days_left": 0.4,
-   "entrants": 150233,
-   "entrants_projection": {
-    "projected": 151741,
-    "low": 151588,
-    "high": 151816,
-    "events": 6
-   },
-   "wr_ms": 96532,
-   "wr_holder": "ALN_Sillon40",
-   "gold_now_ms": 99427,
-   "top100_spread_pct": 0.702,
-   "strong_drivers_posted": [
-    "Didico__15",
-    "Falcon_Naifx",
-    "MetalGear9493",
-    "SFE_BRacer",
-    "SFE_Damian",
-    "VitaIity_Kylian",
-    "Vitality_Kaj",
-    "furunomaru"
-   ],
-   "strong_drivers_total": 25,
-   "regular_event": true,
-   "predicted": {
-    "final_wr_ms": 96532,
-    "gold_ms": 99427,
-    "gold_fast_ms": 99344,
-    "gold_slow_ms": 99427,
-    "final_wr_fast_ms": 96451,
-    "final_wr_slow_ms": 96532,
-    "method": "history: time elapsed + top drivers + top-100 spread"
-   }
-  },
   {
    "event_id": 15457,
    "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15457/",
@@ -94,19 +17,19 @@
    "car": "Mitsubishi Lancer Evolution VIII MR GSR '04",
    "starts": "2026-12-03T18:00:00+11:00",
    "ends": "2026-12-17T17:59:59+11:00",
-   "days_elapsed": 6.6,
-   "days_left": 7.4,
-   "entrants": 96725,
+   "days_elapsed": 7.2,
+   "days_left": 6.8,
+   "entrants": 100137,
    "entrants_projection": {
-    "projected": 135715,
-    "low": 129760,
-    "high": 142085,
-    "events": 5
+    "projected": 135419,
+    "low": 127876,
+    "high": 143366,
+    "events": 7
    },
-   "wr_ms": 63418,
-   "wr_holder": "AT__1826",
-   "gold_now_ms": 65320,
-   "top100_spread_pct": 0.632,
+   "wr_ms": 63416,
+   "wr_holder": "ran251087",
+   "gold_now_ms": 65318,
+   "top100_spread_pct": 0.629,
    "strong_drivers_posted": [
     "AT__1826",
     "MetalGear9493",
@@ -115,12 +38,48 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 63404,
-    "gold_ms": 65306,
-    "gold_fast_ms": 65207,
-    "gold_slow_ms": 65320,
-    "final_wr_fast_ms": 63308,
-    "final_wr_slow_ms": 63418,
+    "final_wr_ms": 63399,
+    "gold_ms": 65300,
+    "gold_fast_ms": 65188,
+    "gold_slow_ms": 65318,
+    "final_wr_fast_ms": 63290,
+    "final_wr_slow_ms": 63416,
+    "method": "history: time elapsed + top drivers + top-100 spread"
+   }
+  },
+  {
+   "event_id": 15493,
+   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15493/",
+   "track": "Autumn Ring - Mini",
+   "category": "unknown",
+   "car": "BMW 2002 Turbo '74",
+   "starts": "2026-12-10T18:00:00+11:00",
+   "ends": "2026-12-24T17:59:59+11:00",
+   "days_elapsed": 0.2,
+   "days_left": 13.8,
+   "entrants": 8372,
+   "entrants_projection": {
+    "projected": 44176,
+    "low": 41421,
+    "high": 47780,
+    "events": 6
+   },
+   "wr_ms": 45537,
+   "wr_holder": "PRT_El_Chapo",
+   "gold_now_ms": 46903,
+   "top100_spread_pct": 1.632,
+   "strong_drivers_posted": [
+    "MetalGear9493"
+   ],
+   "strong_drivers_total": 25,
+   "regular_event": true,
+   "predicted": {
+    "final_wr_ms": 45360,
+    "gold_ms": 46720,
+    "gold_fast_ms": 46620,
+    "gold_slow_ms": 46820,
+    "final_wr_fast_ms": 45263,
+    "final_wr_slow_ms": 45457,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
