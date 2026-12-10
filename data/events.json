@@ -9414,6 +9414,66 @@
    "weather_id": 11093
   }
  },
+ "15504": {
+  "championship": {
+   "global_ranking_id": "",
+   "round_id": -1,
+   "season_id": -1,
+   "total_race_count": 0,
+   "use_divisor_for_valid_races": false,
+   "valid_race_count": 0,
+   "valid_race_divisor": 1
+  },
+  "event": {
+   "begin_date": 1796886000,
+   "end_date": 1798095599,
+   "event_description_key": "OnlineDrift_General_Description",
+   "event_title_key": "OnlineDrift_General_Title",
+   "flyer_image_path": "696_57d47002e35d5dcac61c8e30d078d98b.png",
+   "player_select_type": "FromGarageOrPool",
+   "registration_key": ""
+  },
+  "online": {
+   "begin_date": "2026-12-10T07:00:00Z",
+   "end_date": "2026-12-24T06:59:59Z",
+   "ranking_id": "p_st_1015504_001"
+  },
+  "penalty": {
+   "is_guide_course_off": false,
+   "penalty_level": 0
+  },
+  "pit": {
+   "refueling_speed": 0
+  },
+  "race": {
+   "behavior_damage": "Weak",
+   "behavior_slip_stream_type": "Game",
+   "consume_fuel": 0,
+   "consume_tire": 0,
+   "limit_fuel_capacity": -1,
+   "pit_constraint": 0,
+   "start_type": "StartRolling"
+  },
+  "regulation": {
+   "compounds": [
+    "Hard"
+   ],
+   "limit_car_settings": true,
+   "limit_nos": "Prohibitted",
+   "limit_wide_fender": "Prohibitted",
+   "required_compounds": [],
+   "tire": "Sport",
+   "use_balance_of_power": true
+  },
+  "track": {
+   "course_code": 471,
+   "course_label": "ae115671013d61ec60d2fcf3f720e5d4",
+   "course_layout": 1,
+   "hour": 8,
+   "minute": 46,
+   "weather_id": 2844
+  }
+ },
  "4401": {
   "championship": {
    "global_ranking_id": "",
