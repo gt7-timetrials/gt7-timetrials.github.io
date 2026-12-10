@@ -405,6 +405,36 @@
       "added": "2026-11-30",
       "was": "data/daily/laps/C.csv",
       "note": "Week of 30 November, race C (Gr.4 cars, free choice)."
+    },
+    {
+      "file": "time_trials/15448_yas-marina_Calster_25_1-36.869.csv",
+      "kind": "time trial",
+      "event_id": 15448,
+      "track": "Yas Marina Circuit",
+      "car": "Peugeot L750R HYbrid Vision Gran Turismo, 2017",
+      "driver": "Calster_25",
+      "lap_ms": 96869,
+      "lap": "1:36.869",
+      "event_start": "2026-11-26",
+      "event_end": "2026-12-10",
+      "added": "2026-11-27",
+      "was": "data/reference_laps/telemetry_20261127_175927.csv",
+      "note": "The world record when recorded. The event ended on 10 December with gyalog_kakukk123's 1:36.644 as the final record."
+    },
+    {
+      "file": "time_trials/15450_fuji_N2_SMoreno_1-36.767.csv",
+      "kind": "time trial",
+      "event_id": 15450,
+      "track": "Fuji International Speedway",
+      "car": "Ferrari 296 GT3 '23",
+      "driver": "N2_SMoreno",
+      "lap_ms": 96767,
+      "lap": "1:36.767",
+      "event_start": "2026-11-26",
+      "event_end": "2026-12-10",
+      "added": "2026-11-27",
+      "was": "data/reference_laps/telemetry_20261127_180228.csv",
+      "note": "The world record when recorded. The event ended on 10 December with ALN_Sillon40's 1:36.532 as the final record."
     }
   ]
 }

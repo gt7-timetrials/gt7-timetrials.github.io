@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:54:18.363692+00:00",
+ "generated_at": "2026-12-10T11:57:50.285059+00:00",
  "history_events": 210,
  "snapshot_events": 8,
  "historical_entrants": {
@@ -19,11 +19,11 @@
    "ends": "2026-12-17T17:59:59+11:00",
    "days_elapsed": 7.2,
    "days_left": 6.8,
-   "entrants": 100137,
+   "entrants": 100204,
    "entrants_projection": {
-    "projected": 135419,
-    "low": 127876,
-    "high": 143366,
+    "projected": 135510,
+    "low": 127962,
+    "high": 143462,
     "events": 7
    },
    "wr_ms": 63416,
@@ -57,29 +57,29 @@
    "ends": "2026-12-24T17:59:59+11:00",
    "days_elapsed": 0.2,
    "days_left": 13.8,
-   "entrants": 8372,
+   "entrants": 8619,
    "entrants_projection": {
-    "projected": 44176,
-    "low": 41421,
-    "high": 47780,
+    "projected": 45479,
+    "low": 42643,
+    "high": 49190,
     "events": 6
    },
    "wr_ms": 45537,
    "wr_holder": "PRT_El_Chapo",
    "gold_now_ms": 46903,
-   "top100_spread_pct": 1.632,
+   "top100_spread_pct": 1.607,
    "strong_drivers_posted": [
     "MetalGear9493"
    ],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 45360,
-    "gold_ms": 46720,
-    "gold_fast_ms": 46620,
-    "gold_slow_ms": 46820,
-    "final_wr_fast_ms": 45263,
-    "final_wr_slow_ms": 45457,
+    "final_wr_ms": 45363,
+    "gold_ms": 46723,
+    "gold_fast_ms": 46623,
+    "gold_slow_ms": 46823,
+    "final_wr_fast_ms": 45266,
+    "final_wr_slow_ms": 45460,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
