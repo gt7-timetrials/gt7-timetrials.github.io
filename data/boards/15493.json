@@ -1,9 +1,23 @@
 {
  "event_id": 15493,
- "fetched_at": "2026-12-10T21:37:42.144402+00:00",
+ "fetched_at": "2026-12-11T21:37:36.574703+00:00",
  "list": [
   {
    "display_rank": 1,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45355,
+   "update_time": "2026-12-10T22:17:28Z",
+   "user": {
+    "country_code": "US",
+    "driver_rating": 6,
+    "np_online_id": "DoodleAM",
+    "user_id": "0cdb2bff-a7e5-4666-8af6-322beaa39bfe"
+   }
+  },
+  {
+   "display_rank": 2,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -17,12 +31,12 @@
    }
   },
   {
-   "display_rank": 2,
+   "display_rank": 3,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45423,
-   "update_time": "2026-12-10T15:29:24Z",
+   "score": 45385,
+   "update_time": "2026-12-11T18:39:52Z",
    "user": {
     "country_code": "AU",
     "driver_rating": 6,
@@ -31,21 +45,21 @@
    }
   },
   {
-   "display_rank": 3,
+   "display_rank": 4,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45453,
-   "update_time": "2026-12-10T18:50:33Z",
+   "score": 45467,
+   "update_time": "2026-12-11T20:27:33Z",
    "user": {
-    "country_code": "US",
+    "country_code": "IT",
     "driver_rating": 6,
-    "np_online_id": "DoodleAM",
-    "user_id": "0cdb2bff-a7e5-4666-8af6-322beaa39bfe"
+    "np_online_id": "The_predator__91",
+    "user_id": "a0e66b63-1d3b-4720-8e20-870c7195de1f"
    }
   },
   {
-   "display_rank": 4,
+   "display_rank": 5,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -59,7 +73,7 @@
    }
   },
   {
-   "display_rank": 5,
+   "display_rank": 6,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -73,7 +87,21 @@
    }
   },
   {
-   "display_rank": 6,
+   "display_rank": 7,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45502,
+   "update_time": "2026-12-11T10:35:29Z",
+   "user": {
+    "country_code": "DE",
+    "driver_rating": 6,
+    "np_online_id": "HansDampf_Evo2",
+    "user_id": "ed1b4b77-c554-4e7b-a5f4-7ebe165b1a01"
+   }
+  },
+  {
+   "display_rank": 8,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -87,12 +115,12 @@
    }
   },
   {
-   "display_rank": 7,
+   "display_rank": 9,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45537,
-   "update_time": "2026-12-10T18:02:34Z",
+   "score": 45520,
+   "update_time": "2026-12-11T16:43:32Z",
    "user": {
     "country_code": "DE",
     "driver_rating": 6,
@@ -101,7 +129,21 @@
    }
   },
   {
-   "display_rank": 8,
+   "display_rank": 10,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45535,
+   "update_time": "2026-12-11T10:09:20Z",
+   "user": {
+    "country_code": "JP",
+    "driver_rating": 6,
+    "np_online_id": "Yukkuri-__9",
+    "user_id": "3a633cd5-73ef-4908-9dac-9ba692afeb13"
+   }
+  },
+  {
+   "display_rank": 11,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -115,7 +157,7 @@
    }
   },
   {
-   "display_rank": 9,
+   "display_rank": 12,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -129,7 +171,21 @@
    }
   },
   {
-   "display_rank": 10,
+   "display_rank": 13,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45543,
+   "update_time": "2026-12-10T22:12:24Z",
+   "user": {
+    "country_code": "FR",
+    "driver_rating": 6,
+    "np_online_id": "Macleyyy",
+    "user_id": "8b6a3afe-cee0-4d60-9fe3-6d83678981ce"
+   }
+  },
+  {
+   "display_rank": 14,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -143,21 +199,7 @@
    }
   },
   {
-   "display_rank": 11,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45554,
-   "update_time": "2026-12-10T20:48:08Z",
-   "user": {
-    "country_code": "FR",
-    "driver_rating": 6,
-    "np_online_id": "Macleyyy",
-    "user_id": "8b6a3afe-cee0-4d60-9fe3-6d83678981ce"
-   }
-  },
-  {
-   "display_rank": 12,
+   "display_rank": 15,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -171,7 +213,35 @@
    }
   },
   {
-   "display_rank": 13,
+   "display_rank": 16,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45567,
+   "update_time": "2026-12-11T00:22:28Z",
+   "user": {
+    "country_code": "GB",
+    "driver_rating": 6,
+    "np_online_id": "SFE_Sparks",
+    "user_id": "9c086ba8-69c1-4163-a0a4-0bc4cb6a587e"
+   }
+  },
+  {
+   "display_rank": 17,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45572,
+   "update_time": "2026-12-11T15:44:41Z",
+   "user": {
+    "country_code": "IT",
+    "driver_rating": 6,
+    "np_online_id": "ABS_Gio-31",
+    "user_id": "9a25c7bd-17ed-4eae-b348-1d68d9870709"
+   }
+  },
+  {
+   "display_rank": 18,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -185,35 +255,21 @@
    }
   },
   {
-   "display_rank": 14,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45586,
-   "update_time": "2026-12-10T16:24:42Z",
-   "user": {
-    "country_code": "DE",
-    "driver_rating": 6,
-    "np_online_id": "HansDampf_Evo2",
-    "user_id": "ed1b4b77-c554-4e7b-a5f4-7ebe165b1a01"
-   }
-  },
-  {
-   "display_rank": 15,
+   "display_rank": 19,
    "ranking_stats": {
     "car_code": 3448
    },
    "score": 45598,
-   "update_time": "2026-12-10T16:27:39Z",
+   "update_time": "2026-12-11T20:11:32Z",
    "user": {
-    "country_code": "IT",
-    "driver_rating": 6,
-    "np_online_id": "ABS_Gio-31",
-    "user_id": "9a25c7bd-17ed-4eae-b348-1d68d9870709"
+    "country_code": "MX",
+    "driver_rating": 4,
+    "np_online_id": "Arbac8",
+    "user_id": "e400475c-0a80-488b-a5f6-f19b21c2536e"
    }
   },
   {
-   "display_rank": 16,
+   "display_rank": 20,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -227,7 +283,77 @@
    }
   },
   {
-   "display_rank": 17,
+   "display_rank": 21,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45606,
+   "update_time": "2026-12-11T15:27:03Z",
+   "user": {
+    "country_code": "DE",
+    "driver_rating": 4,
+    "np_online_id": "PadRacerStefan",
+    "user_id": "5c5b078c-0540-4a4b-9c8b-7452ca777740"
+   }
+  },
+  {
+   "display_rank": 22,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45612,
+   "update_time": "2026-12-11T19:24:25Z",
+   "user": {
+    "country_code": "SA",
+    "driver_rating": 4,
+    "np_online_id": "OTS_SAW-IV",
+    "user_id": "9346fefb-0b20-4821-9cd6-24b4fa4dfd50"
+   }
+  },
+  {
+   "display_rank": 23,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45615,
+   "update_time": "2026-12-10T22:00:30Z",
+   "user": {
+    "country_code": "DE",
+    "driver_rating": 3,
+    "np_online_id": "c_r_o_m_e_",
+    "user_id": "a0fc2800-2663-4525-bc95-3b617f676463"
+   }
+  },
+  {
+   "display_rank": 24,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45625,
+   "update_time": "2026-12-10T21:42:28Z",
+   "user": {
+    "country_code": "IT",
+    "driver_rating": 6,
+    "np_online_id": "suglino",
+    "user_id": "4efc6287-a18f-48c3-9536-7e53558e04eb"
+   }
+  },
+  {
+   "display_rank": 25,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45629,
+   "update_time": "2026-12-11T14:01:38Z",
+   "user": {
+    "country_code": "US",
+    "driver_rating": 5,
+    "np_online_id": "F1-Manimal",
+    "user_id": "ed6831b7-7938-4138-9b7d-c4ad4814aeae"
+   }
+  },
+  {
+   "display_rank": 26,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -241,7 +367,7 @@
    }
   },
   {
-   "display_rank": 18,
+   "display_rank": 27,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -255,7 +381,7 @@
    }
   },
   {
-   "display_rank": 19,
+   "display_rank": 28,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -269,7 +395,21 @@
    }
   },
   {
-   "display_rank": 20,
+   "display_rank": 29,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45644,
+   "update_time": "2026-12-11T19:43:19Z",
+   "user": {
+    "country_code": "ES",
+    "driver_rating": 6,
+    "np_online_id": "WGP_McLS",
+    "user_id": "50d32cb7-ded4-47b3-b651-3999c5abea57"
+   }
+  },
+  {
+   "display_rank": 30,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -283,7 +423,7 @@
    }
   },
   {
-   "display_rank": 21,
+   "display_rank": 31,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -297,7 +437,21 @@
    }
   },
   {
-   "display_rank": 22,
+   "display_rank": 32,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45656,
+   "update_time": "2026-12-11T15:27:20Z",
+   "user": {
+    "country_code": "NO",
+    "driver_rating": 4,
+    "np_online_id": "imfatplzhlp",
+    "user_id": "54090ea7-5530-4459-b70c-1ece96f2739f"
+   }
+  },
+  {
+   "display_rank": 33,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -311,7 +465,21 @@
    }
   },
   {
-   "display_rank": 23,
+   "display_rank": 34,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45675,
+   "update_time": "2026-12-11T18:26:59Z",
+   "user": {
+    "country_code": "ES",
+    "driver_rating": 6,
+    "np_online_id": "secar",
+    "user_id": "c7199ddf-69c6-4718-b12d-5e7733343fd3"
+   }
+  },
+  {
+   "display_rank": 35,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -325,21 +493,21 @@
    }
   },
   {
-   "display_rank": 24,
+   "display_rank": 36,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45685,
-   "update_time": "2026-12-10T10:24:45Z",
+   "score": 45693,
+   "update_time": "2026-12-11T15:24:53Z",
    "user": {
-    "country_code": "JP",
-    "driver_rating": 6,
-    "np_online_id": "Yukkuri-__9",
-    "user_id": "3a633cd5-73ef-4908-9dac-9ba692afeb13"
+    "country_code": "DK",
+    "driver_rating": 5,
+    "np_online_id": "stefan_xtm",
+    "user_id": "43e740a2-19e2-48e3-ba56-acb825b2439d"
    }
   },
   {
-   "display_rank": 25,
+   "display_rank": 37,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -353,7 +521,7 @@
    }
   },
   {
-   "display_rank": 26,
+   "display_rank": 38,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -367,21 +535,21 @@
    }
   },
   {
-   "display_rank": 27,
+   "display_rank": 39,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45704,
-   "update_time": "2026-12-10T16:39:51Z",
+   "score": 45701,
+   "update_time": "2026-12-10T23:30:48Z",
    "user": {
-    "country_code": "ES",
+    "country_code": "US",
     "driver_rating": 6,
-    "np_online_id": "WGP_McLS",
-    "user_id": "50d32cb7-ded4-47b3-b651-3999c5abea57"
+    "np_online_id": "VQS_Drifter",
+    "user_id": "aa23f84c-9040-4557-baf2-78396fdca75b"
    }
   },
   {
-   "display_rank": 28,
+   "display_rank": 40,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -395,7 +563,7 @@
    }
   },
   {
-   "display_rank": 29,
+   "display_rank": 41,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -409,7 +577,77 @@
    }
   },
   {
-   "display_rank": 30,
+   "display_rank": 42,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45712,
+   "update_time": "2026-12-11T10:28:52Z",
+   "user": {
+    "country_code": "FR",
+    "driver_rating": 6,
+    "np_online_id": "BIG-STEF-38",
+    "user_id": "0b289182-36e0-4117-98d2-09d9e8998491"
+   }
+  },
+  {
+   "display_rank": 43,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45715,
+   "update_time": "2026-12-11T19:11:51Z",
+   "user": {
+    "country_code": "JP",
+    "driver_rating": 4,
+    "np_online_id": "touge-drift-ae86",
+    "user_id": "398721ad-151c-4bb8-883c-04ae5730b974"
+   }
+  },
+  {
+   "display_rank": 44,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45715,
+   "update_time": "2026-12-11T21:35:18Z",
+   "user": {
+    "country_code": "JP",
+    "driver_rating": 6,
+    "np_online_id": "YZF",
+    "user_id": "653ce6a2-604b-4e7f-9f10-85b37fc41192"
+   }
+  },
+  {
+   "display_rank": 45,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45718,
+   "update_time": "2026-12-11T20:24:42Z",
+   "user": {
+    "country_code": "FI",
+    "driver_rating": 6,
+    "np_online_id": "FGR_Irtzux",
+    "user_id": "1de1d30a-971e-491d-a6b1-5cd4dcc21b39"
+   }
+  },
+  {
+   "display_rank": 46,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45723,
+   "update_time": "2026-12-11T15:08:49Z",
+   "user": {
+    "country_code": "US",
+    "driver_rating": 4,
+    "np_online_id": "Allirezz",
+    "user_id": "742b3ee9-041b-4d7e-b3e2-c9aac5747e7a"
+   }
+  },
+  {
+   "display_rank": 47,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -423,7 +661,7 @@
    }
   },
   {
-   "display_rank": 31,
+   "display_rank": 48,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -437,7 +675,7 @@
    }
   },
   {
-   "display_rank": 32,
+   "display_rank": 49,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -451,35 +689,63 @@
    }
   },
   {
-   "display_rank": 33,
+   "display_rank": 50,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45740,
-   "update_time": "2026-12-10T15:28:51Z",
+   "score": 45737,
+   "update_time": "2026-12-10T21:58:14Z",
    "user": {
-    "country_code": "NO",
-    "driver_rating": 4,
-    "np_online_id": "imfatplzhlp",
-    "user_id": "54090ea7-5530-4459-b70c-1ece96f2739f"
+    "country_code": "AU",
+    "driver_rating": 6,
+    "np_online_id": "warrior2167",
+    "user_id": "06fa367d-2c16-4699-ac6b-504913b8e131"
    }
   },
   {
-   "display_rank": 34,
+   "display_rank": 51,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45741,
-   "update_time": "2026-12-10T21:05:56Z",
+   "score": 45738,
+   "update_time": "2026-12-11T16:52:13Z",
    "user": {
-    "country_code": "US",
+    "country_code": "JP",
     "driver_rating": 5,
-    "np_online_id": "F1-Manimal",
-    "user_id": "ed6831b7-7938-4138-9b7d-c4ad4814aeae"
+    "np_online_id": "JungIe_26",
+    "user_id": "de5b5a8e-47e4-4094-9d88-a0af2a81bcbf"
    }
   },
   {
-   "display_rank": 35,
+   "display_rank": 52,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45744,
+   "update_time": "2026-12-11T08:00:39Z",
+   "user": {
+    "country_code": "CA",
+    "driver_rating": 5,
+    "np_online_id": "skidmark_gg",
+    "user_id": "17af0727-e826-4b82-8a0e-97f4426834ac"
+   }
+  },
+  {
+   "display_rank": 53,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45747,
+   "update_time": "2026-12-11T09:47:48Z",
+   "user": {
+    "country_code": "FI",
+    "driver_rating": 6,
+    "np_online_id": "Jusmo888",
+    "user_id": "1996c69c-b06b-4666-8953-70a514a0b1d1"
+   }
+  },
+  {
+   "display_rank": 54,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -493,21 +759,119 @@
    }
   },
   {
-   "display_rank": 36,
+   "display_rank": 55,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45768,
-   "update_time": "2026-12-10T21:35:33Z",
+   "score": 45754,
+   "update_time": "2026-12-11T07:06:27Z",
    "user": {
-    "country_code": "IT",
-    "driver_rating": 6,
-    "np_online_id": "suglino",
-    "user_id": "4efc6287-a18f-48c3-9536-7e53558e04eb"
+    "country_code": "JP",
+    "driver_rating": 4,
+    "np_online_id": "kobayashi-5_5",
+    "user_id": "fe97c0e3-977c-408d-b765-619845252908"
    }
   },
   {
-   "display_rank": 37,
+   "display_rank": 56,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45756,
+   "update_time": "2026-12-11T06:18:53Z",
+   "user": {
+    "country_code": "JP",
+    "driver_rating": 5,
+    "np_online_id": "egg50yen",
+    "user_id": "71d6d866-e3c5-4762-a109-dd88c960f15d"
+   }
+  },
+  {
+   "display_rank": 57,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45756,
+   "update_time": "2026-12-11T15:25:45Z",
+   "user": {
+    "country_code": "JP",
+    "driver_rating": 5,
+    "np_online_id": "mega-interior33",
+    "user_id": "f16a1c68-25aa-4c7c-8fc5-f2f8db17eb1f"
+   }
+  },
+  {
+   "display_rank": 58,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45756,
+   "update_time": "2026-12-11T20:19:01Z",
+   "user": {
+    "country_code": "DE",
+    "driver_rating": 6,
+    "np_online_id": "anq3lo29",
+    "user_id": "a25d9376-b21d-418e-b560-7053ad2cb937"
+   }
+  },
+  {
+   "display_rank": 59,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45757,
+   "update_time": "2026-12-10T23:00:01Z",
+   "user": {
+    "country_code": "ES",
+    "driver_rating": 6,
+    "np_online_id": "SP-robersuar",
+    "user_id": "2541de6a-08e9-4e71-892b-1ab2f3435df8"
+   }
+  },
+  {
+   "display_rank": 60,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45762,
+   "update_time": "2026-12-11T19:48:23Z",
+   "user": {
+    "country_code": "DK",
+    "driver_rating": 5,
+    "np_online_id": "MortenCR",
+    "user_id": "89f01ba3-decf-4dda-93ea-705accde4fec"
+   }
+  },
+  {
+   "display_rank": 61,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45763,
+   "update_time": "2026-12-10T22:13:01Z",
+   "user": {
+    "country_code": "FR",
+    "driver_rating": 6,
+    "np_online_id": "MYTEAM-ZAL",
+    "user_id": "e257429b-e46e-4383-8639-59068d1ab01f"
+   }
+  },
+  {
+   "display_rank": 62,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45767,
+   "update_time": "2026-12-11T09:20:11Z",
+   "user": {
+    "country_code": "NL",
+    "driver_rating": 4,
+    "np_online_id": "atb-kampioen",
+    "user_id": "edc3d23c-dba0-4049-a725-722f1f098411"
+   }
+  },
+  {
+   "display_rank": 63,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -521,7 +885,7 @@
    }
   },
   {
-   "display_rank": 38,
+   "display_rank": 64,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -535,7 +899,7 @@
    }
   },
   {
-   "display_rank": 39,
+   "display_rank": 65,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -549,7 +913,7 @@
    }
   },
   {
-   "display_rank": 40,
+   "display_rank": 66,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -563,7 +927,77 @@
    }
   },
   {
-   "display_rank": 41,
+   "display_rank": 67,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45778,
+   "update_time": "2026-12-11T20:00:21Z",
+   "user": {
+    "country_code": "IT",
+    "driver_rating": 5,
+    "np_online_id": "guerrots-titan",
+    "user_id": "9227bd34-2623-4b3d-b531-8cb22b0789dc"
+   }
+  },
+  {
+   "display_rank": 68,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45780,
+   "update_time": "2026-12-11T20:05:44Z",
+   "user": {
+    "country_code": "AT",
+    "driver_rating": 6,
+    "np_online_id": "ART-Toni87",
+    "user_id": "4ec2d3f6-9722-4d3b-912f-6e3e8bf14895"
+   }
+  },
+  {
+   "display_rank": 69,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45785,
+   "update_time": "2026-12-11T14:21:00Z",
+   "user": {
+    "country_code": "IT",
+    "driver_rating": 6,
+    "np_online_id": "ElPampaCico",
+    "user_id": "262d207f-5f04-4e30-a9ee-cba6f68883da"
+   }
+  },
+  {
+   "display_rank": 70,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45788,
+   "update_time": "2026-12-11T09:06:26Z",
+   "user": {
+    "country_code": "BR",
+    "driver_rating": 5,
+    "np_online_id": "LEO_SENNA_BULL",
+    "user_id": "d007203d-b143-4af3-b994-88f979a3f96a"
+   }
+  },
+  {
+   "display_rank": 71,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45788,
+   "update_time": "2026-12-11T19:28:40Z",
+   "user": {
+    "country_code": "US",
+    "driver_rating": 4,
+    "np_online_id": "jhonnmckenzyee",
+    "user_id": "4f190aab-3463-4703-a6af-fb12691baf29"
+   }
+  },
+  {
+   "display_rank": 72,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -577,7 +1011,21 @@
    }
   },
   {
-   "display_rank": 42,
+   "display_rank": 73,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45789,
+   "update_time": "2026-12-11T04:41:46Z",
+   "user": {
+    "country_code": "CO",
+    "driver_rating": 5,
+    "np_online_id": "Krl_fight",
+    "user_id": "de14371e-5eb9-4391-b280-1e067e010042"
+   }
+  },
+  {
+   "display_rank": 74,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -591,7 +1039,7 @@
    }
   },
   {
-   "display_rank": 43,
+   "display_rank": 75,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -605,21 +1053,77 @@
    }
   },
   {
-   "display_rank": 44,
+   "display_rank": 76,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45798,
-   "update_time": "2026-12-10T16:34:37Z",
+   "score": 45794,
+   "update_time": "2026-12-11T21:29:01Z",
    "user": {
-    "country_code": "JP",
-    "driver_rating": 5,
-    "np_online_id": "JungIe_26",
-    "user_id": "de5b5a8e-47e4-4094-9d88-a0af2a81bcbf"
+    "country_code": "IT",
+    "driver_rating": 6,
+    "np_online_id": "as_ps_4",
+    "user_id": "abd7dab2-8737-41ca-94b4-780830b5ee3d"
    }
   },
   {
-   "display_rank": 45,
+   "display_rank": 77,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45795,
+   "update_time": "2026-12-11T11:18:15Z",
+   "user": {
+    "country_code": "NO",
+    "driver_rating": 5,
+    "np_online_id": "Casseragi",
+    "user_id": "edb7a244-8647-46e3-bfa7-272b75ec3608"
+   }
+  },
+  {
+   "display_rank": 78,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45795,
+   "update_time": "2026-12-11T20:12:06Z",
+   "user": {
+    "country_code": "FR",
+    "driver_rating": 4,
+    "np_online_id": "JIM903",
+    "user_id": "e96b1853-e85d-4b39-8af5-cab448900f8d"
+   }
+  },
+  {
+   "display_rank": 79,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45805,
+   "update_time": "2026-12-11T00:11:23Z",
+   "user": {
+    "country_code": "FR",
+    "driver_rating": 5,
+    "np_online_id": "Mikess0586",
+    "user_id": "25921d16-249e-4e54-9dcc-02de50125a59"
+   }
+  },
+  {
+   "display_rank": 80,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45806,
+   "update_time": "2026-12-11T03:11:49Z",
+   "user": {
+    "country_code": "BR",
+    "driver_rating": 6,
+    "np_online_id": "RAFAELLO_SR_YT",
+    "user_id": "16aa7a50-d04a-4752-8e23-106a5e663e4a"
+   }
+  },
+  {
+   "display_rank": 81,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -633,7 +1137,63 @@
    }
   },
   {
-   "display_rank": 46,
+   "display_rank": 82,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45810,
+   "update_time": "2026-12-11T01:35:15Z",
+   "user": {
+    "country_code": "AR",
+    "driver_rating": 6,
+    "np_online_id": "dlobelos",
+    "user_id": "3d879cec-d22b-4af0-8658-97d3f2b6a14f"
+   }
+  },
+  {
+   "display_rank": 83,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45812,
+   "update_time": "2026-12-11T09:10:20Z",
+   "user": {
+    "country_code": "AU",
+    "driver_rating": 5,
+    "np_online_id": "apex_64_",
+    "user_id": "d0a157d7-fe8c-4f3a-8b3e-c05c30c68c71"
+   }
+  },
+  {
+   "display_rank": 84,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45812,
+   "update_time": "2026-12-11T10:20:19Z",
+   "user": {
+    "country_code": "US",
+    "driver_rating": 6,
+    "np_online_id": "dctrburdock",
+    "user_id": "01ef5e55-19d8-4729-a74a-d2157423195a"
+   }
+  },
+  {
+   "display_rank": 85,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45813,
+   "update_time": "2026-12-11T19:57:17Z",
+   "user": {
+    "country_code": "IT",
+    "driver_rating": 6,
+    "np_online_id": "SRT_Niky",
+    "user_id": "c980ce31-7ce4-4c82-b938-3e7f726ae079"
+   }
+  },
+  {
+   "display_rank": 86,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -647,21 +1207,21 @@
    }
   },
   {
-   "display_rank": 47,
+   "display_rank": 87,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45817,
-   "update_time": "2026-12-10T21:29:19Z",
+   "score": 45815,
+   "update_time": "2026-12-11T20:47:27Z",
    "user": {
-    "country_code": "IT",
+    "country_code": "HR",
     "driver_rating": 6,
-    "np_online_id": "The_predator__91",
-    "user_id": "a0e66b63-1d3b-4720-8e20-870c7195de1f"
+    "np_online_id": "CAPO-PEGASO",
+    "user_id": "8a7830e1-18c5-4c54-aa48-e8fb70456cc0"
    }
   },
   {
-   "display_rank": 48,
+   "display_rank": 88,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -675,7 +1235,7 @@
    }
   },
   {
-   "display_rank": 49,
+   "display_rank": 89,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -689,21 +1249,7 @@
    }
   },
   {
-   "display_rank": 50,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45820,
-   "update_time": "2026-12-10T20:26:35Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 5,
-    "np_online_id": "guerrots-titan",
-    "user_id": "9227bd34-2623-4b3d-b531-8cb22b0789dc"
-   }
-  },
-  {
-   "display_rank": 51,
+   "display_rank": 90,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -717,7 +1263,35 @@
    }
   },
   {
-   "display_rank": 52,
+   "display_rank": 91,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45821,
+   "update_time": "2026-12-11T14:04:09Z",
+   "user": {
+    "country_code": "HK",
+    "driver_rating": 5,
+    "np_online_id": "dchank1226",
+    "user_id": "c7689ab3-510c-49a6-9324-414fb15674f6"
+   }
+  },
+  {
+   "display_rank": 92,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45829,
+   "update_time": "2026-12-11T10:50:35Z",
+   "user": {
+    "country_code": "FI",
+    "driver_rating": 4,
+    "np_online_id": "OltskuON",
+    "user_id": "e09290c0-09ed-44be-8915-242b2071fd86"
+   }
+  },
+  {
+   "display_rank": 93,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -731,21 +1305,35 @@
    }
   },
   {
-   "display_rank": 53,
+   "display_rank": 94,
    "ranking_stats": {
     "car_code": 3448
    },
    "score": 45840,
-   "update_time": "2026-12-10T19:52:26Z",
+   "update_time": "2026-12-11T18:59:19Z",
    "user": {
-    "country_code": "DK",
-    "driver_rating": 5,
-    "np_online_id": "MortenCR",
-    "user_id": "89f01ba3-decf-4dda-93ea-705accde4fec"
+    "country_code": "GB",
+    "driver_rating": 1,
+    "np_online_id": "crusty-muffin-67",
+    "user_id": "7711cff9-a601-42ee-9fa2-d6ff591466c1"
    }
   },
   {
-   "display_rank": 54,
+   "display_rank": 95,
+   "ranking_stats": {
+    "car_code": 3448
+   },
+   "score": 45842,
+   "update_time": "2026-12-11T10:30:56Z",
+   "user": {
+    "country_code": "JP",
+    "driver_rating": 2,
+    "np_online_id": "suzugp27jp",
+    "user_id": "dff19468-0b44-43e3-aa8b-adec6e2ff09e"
+   }
+  },
+  {
+   "display_rank": 96,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -759,7 +1347,7 @@
    }
   },
   {
-   "display_rank": 55,
+   "display_rank": 97,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -773,7 +1361,7 @@
    }
   },
   {
-   "display_rank": 56,
+   "display_rank": 98,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -787,21 +1375,7 @@
    }
   },
   {
-   "display_rank": 57,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45850,
-   "update_time": "2026-12-10T10:34:48Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 4,
-    "np_online_id": "kobayashi-5_5",
-    "user_id": "fe97c0e3-977c-408d-b765-619845252908"
-   }
-  },
-  {
-   "display_rank": 58,
+   "display_rank": 99,
    "ranking_stats": {
     "car_code": 3448
    },
@@ -815,593 +1389,19 @@
    }
   },
   {
-   "display_rank": 59,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45856,
-   "update_time": "2026-12-10T14:25:11Z",
-   "user": {
-    "country_code": "GB",
-    "driver_rating": 5,
-    "np_online_id": "Shoomi_VR",
-    "user_id": "b09b445d-74f5-47f2-919a-40311b677036"
-   }
-  },
-  {
-   "display_rank": 60,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45866,
-   "update_time": "2026-12-10T18:01:41Z",
-   "user": {
-    "country_code": "NL",
-    "driver_rating": 4,
-    "np_online_id": "atb-kampioen",
-    "user_id": "edc3d23c-dba0-4049-a725-722f1f098411"
-   }
-  },
-  {
-   "display_rank": 61,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45871,
-   "update_time": "2026-12-10T13:52:31Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 6,
-    "np_online_id": "RRM_Burrasca22",
-    "user_id": "0fc08cfc-0d4f-476b-b5bd-f09f89c8d3d2"
-   }
-  },
-  {
-   "display_rank": 62,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45873,
-   "update_time": "2026-12-10T10:01:29Z",
-   "user": {
-    "country_code": "FR",
-    "driver_rating": 6,
-    "np_online_id": "BIG-STEF-38",
-    "user_id": "0b289182-36e0-4117-98d2-09d9e8998491"
-   }
-  },
-  {
-   "display_rank": 63,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45882,
-   "update_time": "2026-12-10T17:19:34Z",
-   "user": {
-    "country_code": "GB",
-    "driver_rating": 6,
-    "np_online_id": "KD_thaKai",
-    "user_id": "a509f67d-4fee-4908-96dc-418842bea5b7"
-   }
-  },
-  {
-   "display_rank": 64,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45885,
-   "update_time": "2026-12-10T16:47:00Z",
-   "user": {
-    "country_code": "ES",
-    "driver_rating": 7,
-    "np_online_id": "Falcon_PolUrra",
-    "user_id": "267a76bd-15b6-44c3-81a5-dfd521a8ea51"
-   }
-  },
-  {
-   "display_rank": 65,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45888,
-   "update_time": "2026-12-10T13:17:58Z",
-   "user": {
-    "country_code": "FR",
-    "driver_rating": 6,
-    "np_online_id": "FRK_icewan",
-    "user_id": "a3c0ff3a-675a-46be-916b-718874863175"
-   }
-  },
-  {
-   "display_rank": 66,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45890,
-   "update_time": "2026-12-10T11:20:53Z",
-   "user": {
-    "country_code": "DE",
-    "driver_rating": 5,
-    "np_online_id": "PGMotorsport",
-    "user_id": "8746182c-997e-4785-867c-e927dc0fe79b"
-   }
-  },
-  {
-   "display_rank": 67,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45893,
-   "update_time": "2026-12-10T15:57:38Z",
-   "user": {
-    "country_code": "CL",
-    "driver_rating": 4,
-    "np_online_id": "MvD_Emi-_-",
-    "user_id": "a649ae69-ec65-4cec-b813-ab9dd8203b72"
-   }
-  },
-  {
-   "display_rank": 68,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45896,
-   "update_time": "2026-12-10T15:26:46Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 5,
-    "np_online_id": "AXEL76__",
-    "user_id": "9f4ee211-d070-4ff0-a4d4-5f47541ae158"
-   }
-  },
-  {
-   "display_rank": 69,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45898,
-   "update_time": "2026-12-10T21:08:57Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 6,
-    "np_online_id": "ElPampaCico",
-    "user_id": "262d207f-5f04-4e30-a9ee-cba6f68883da"
-   }
-  },
-  {
-   "display_rank": 70,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45903,
-   "update_time": "2026-12-10T15:50:22Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 1,
-    "np_online_id": "Hs6id4aR",
-    "user_id": "16b8639b-119f-45d4-9d7a-09f5f1cca808"
-   }
-  },
-  {
-   "display_rank": 71,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45907,
-   "update_time": "2026-12-10T16:27:16Z",
-   "user": {
-    "country_code": "ES",
-    "driver_rating": 5,
-    "np_online_id": "Jabao34RD",
-    "user_id": "47a96430-3709-424d-bd34-a3a6df072cd4"
-   }
-  },
-  {
-   "display_rank": 72,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45908,
-   "update_time": "2026-12-10T10:46:04Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 5,
-    "np_online_id": "CBR_Cester1978",
-    "user_id": "bce231c5-0aac-4dbd-b1e4-c934af7b7102"
-   }
-  },
-  {
-   "display_rank": 73,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45913,
-   "update_time": "2026-12-10T14:19:26Z",
-   "user": {
-    "country_code": "US",
-    "driver_rating": 6,
-    "np_online_id": "Shoomiusa",
-    "user_id": "9e9db3db-16d5-40f6-b682-0c550fa84a52"
-   }
-  },
-  {
-   "display_rank": 74,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45913,
-   "update_time": "2026-12-10T18:20:13Z",
-   "user": {
-    "country_code": "NL",
-    "driver_rating": 5,
-    "np_online_id": "P_O_D_65",
-    "user_id": "524c3854-a549-478c-8351-336446f1b57e"
-   }
-  },
-  {
-   "display_rank": 75,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45914,
-   "update_time": "2026-12-10T14:43:45Z",
-   "user": {
-    "country_code": "GR",
-    "driver_rating": 6,
-    "np_online_id": "sot__85",
-    "user_id": "60946e87-c91e-4fdc-8b0a-76e20f669cfe"
-   }
-  },
-  {
-   "display_rank": 76,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45916,
-   "update_time": "2026-12-10T14:36:29Z",
-   "user": {
-    "country_code": "FI",
-    "driver_rating": 6,
-    "np_online_id": "sdi_03",
-    "user_id": "78216472-6e7d-430b-ad3e-d3200b3aa437"
-   }
-  },
-  {
-   "display_rank": 77,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45917,
-   "update_time": "2026-12-10T12:20:42Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 5,
-    "np_online_id": "cien16moon",
-    "user_id": "f7660aba-3f60-4d0c-aab5-60279148990c"
-   }
-  },
-  {
-   "display_rank": 78,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45918,
-   "update_time": "2026-12-10T21:29:20Z",
-   "user": {
-    "country_code": "DE",
-    "driver_rating": 3,
-    "np_online_id": "c_r_o_m_e_",
-    "user_id": "a0fc2800-2663-4525-bc95-3b617f676463"
-   }
-  },
-  {
-   "display_rank": 79,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45921,
-   "update_time": "2026-12-10T19:42:53Z",
-   "user": {
-    "country_code": "DE",
-    "driver_rating": 4,
-    "np_online_id": "Ralph_Hoeppner",
-    "user_id": "68b9bf3c-a2e2-46f9-8274-225185b2488a"
-   }
-  },
-  {
-   "display_rank": 80,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45930,
-   "update_time": "2026-12-10T09:15:33Z",
-   "user": {
-    "country_code": "AU",
-    "driver_rating": 5,
-    "np_online_id": "timdiragz",
-    "user_id": "4530261d-a103-424a-8097-d05b787f8028"
-   }
-  },
-  {
-   "display_rank": 81,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45934,
-   "update_time": "2026-12-10T10:47:53Z",
-   "user": {
-    "country_code": "FR",
-    "driver_rating": 6,
-    "np_online_id": "JeyM",
-    "user_id": "57b6f17f-83df-4e74-b467-62f6f4717c2c"
-   }
-  },
-  {
-   "display_rank": 82,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45935,
-   "update_time": "2026-12-10T20:59:30Z",
-   "user": {
-    "country_code": "DE",
-    "driver_rating": 6,
-    "np_online_id": "xD-Max-xD",
-    "user_id": "c98bd263-c50c-4534-9159-3dbbb63d2a90"
-   }
-  },
-  {
-   "display_rank": 83,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45936,
-   "update_time": "2026-12-10T13:33:11Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 5,
-    "np_online_id": "MARRON-41",
-    "user_id": "feea0fc9-9fa0-40b2-8b23-2564069b58d9"
-   }
-  },
-  {
-   "display_rank": 84,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45936,
-   "update_time": "2026-12-10T17:56:23Z",
-   "user": {
-    "country_code": "FI",
-    "driver_rating": 5,
-    "np_online_id": "sulka",
-    "user_id": "348e6130-303f-4217-838a-a415e7df07b7"
-   }
-  },
-  {
-   "display_rank": 85,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45937,
-   "update_time": "2026-12-10T17:42:11Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 6,
-    "np_online_id": "NA-VERIUS",
-    "user_id": "cba8295d-c454-461f-9958-3554707d88a6"
-   }
-  },
-  {
-   "display_rank": 86,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45938,
-   "update_time": "2026-12-10T16:25:45Z",
-   "user": {
-    "country_code": "BE",
-    "driver_rating": 6,
-    "np_online_id": "TYR_Drokz",
-    "user_id": "88d81dd3-febb-4dc2-b029-25943fc5c015"
-   }
-  },
-  {
-   "display_rank": 87,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45939,
-   "update_time": "2026-12-10T10:33:22Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 6,
-    "np_online_id": "thiro_1969",
-    "user_id": "29e406c9-3bab-4a1e-9a86-f1d610400bcb"
-   }
-  },
-  {
-   "display_rank": 88,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45940,
-   "update_time": "2026-12-10T14:17:14Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 6,
-    "np_online_id": "YZF",
-    "user_id": "653ce6a2-604b-4e7f-9f10-85b37fc41192"
-   }
-  },
-  {
-   "display_rank": 89,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45940,
-   "update_time": "2026-12-10T15:08:54Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 5,
-    "np_online_id": "Speed_Sicily05",
-    "user_id": "74b18c5d-7dd4-47c6-b799-646e29bbc409"
-   }
-  },
-  {
-   "display_rank": 90,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45940,
-   "update_time": "2026-12-10T20:08:19Z",
-   "user": {
-    "country_code": "SG",
-    "driver_rating": 4,
-    "np_online_id": "khoong",
-    "user_id": "146063d4-6c7a-4b47-b049-1d17e1196046"
-   }
-  },
-  {
-   "display_rank": 91,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45941,
-   "update_time": "2026-12-10T21:05:54Z",
-   "user": {
-    "country_code": "DE",
-    "driver_rating": 4,
-    "np_online_id": "AlexAlien66",
-    "user_id": "bf0ea3e5-a5af-40b0-830a-81132f6ba124"
-   }
-  },
-  {
-   "display_rank": 92,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45943,
-   "update_time": "2026-12-10T16:17:57Z",
-   "user": {
-    "country_code": "GB",
-    "driver_rating": 6,
-    "np_online_id": "Testmonkey_VR2",
-    "user_id": "00d23f1f-9e4e-4b62-b1e6-20a50734a9bf"
-   }
-  },
-  {
-   "display_rank": 93,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45946,
-   "update_time": "2026-12-10T09:16:32Z",
-   "user": {
-    "country_code": "ES",
-    "driver_rating": 4,
-    "np_online_id": "SBenages24",
-    "user_id": "0e02c9d7-72c1-464e-b6de-93ffd316cd4b"
-   }
-  },
-  {
-   "display_rank": 94,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45946,
-   "update_time": "2026-12-10T16:20:06Z",
-   "user": {
-    "country_code": "BG",
-    "driver_rating": 6,
-    "np_online_id": "mc_larenBG",
-    "user_id": "38dc7a8f-e494-4773-abe0-81e37430ed09"
-   }
-  },
-  {
-   "display_rank": 95,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45948,
-   "update_time": "2026-12-10T20:37:14Z",
-   "user": {
-    "country_code": "IT",
-    "driver_rating": 6,
-    "np_online_id": "RsR_Fandrea",
-    "user_id": "b9bd34ba-8383-4384-b2b8-873d30899d0f"
-   }
-  },
-  {
-   "display_rank": 96,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45952,
-   "update_time": "2026-12-10T19:49:05Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 6,
-    "np_online_id": "D-gt_801",
-    "user_id": "bc17d6e6-98c9-4cb4-955d-3af857ff453a"
-   }
-  },
-  {
-   "display_rank": 97,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45953,
-   "update_time": "2026-12-10T13:47:35Z",
-   "user": {
-    "country_code": "JP",
-    "driver_rating": 6,
-    "np_online_id": "Dstinct_meipru",
-    "user_id": "1e45b2b5-9422-4238-bee6-7b57678c6470"
-   }
-  },
-  {
-   "display_rank": 98,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45954,
-   "update_time": "2026-12-10T17:49:11Z",
-   "user": {
-    "country_code": "CZ",
-    "driver_rating": 5,
-    "np_online_id": "GTB-Petr68",
-    "user_id": "1d6cd5c1-fc65-476d-aac4-88c01933a07b"
-   }
-  },
-  {
-   "display_rank": 99,
-   "ranking_stats": {
-    "car_code": 3448
-   },
-   "score": 45955,
-   "update_time": "2026-12-10T10:58:50Z",
-   "user": {
-    "country_code": "US",
-    "driver_rating": 5,
-    "np_online_id": "MrHugeDab",
-    "user_id": "b500f21e-db23-4672-a069-9c0a8508edc4"
-   }
-  },
-  {
    "display_rank": 100,
    "ranking_stats": {
     "car_code": 3448
    },
-   "score": 45964,
-   "update_time": "2026-12-10T11:43:31Z",
+   "score": 45851,
+   "update_time": "2026-12-11T20:27:03Z",
    "user": {
-    "country_code": "US",
+    "country_code": "ES",
     "driver_rating": 6,
-    "np_online_id": "dctrburdock",
-    "user_id": "01ef5e55-19d8-4729-a74a-d2157423195a"
+    "np_online_id": "JKT_Alex-AM92",
+    "user_id": "8660cd52-78d5-4873-9aa6-59a542fe2d29"
    }
   }
  ],
- "total": 31501
+ "total": 55945
 }

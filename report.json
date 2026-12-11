@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:37:42.144402+00:00",
+ "generated_at": "2026-12-11T21:37:36.574703+00:00",
  "history_events": 210,
  "snapshot_events": 8,
  "historical_entrants": {
@@ -17,19 +17,19 @@
    "car": "Mitsubishi Lancer Evolution VIII MR GSR '04",
    "starts": "2026-12-03T18:00:00+11:00",
    "ends": "2026-12-17T17:59:59+11:00",
-   "days_elapsed": 7.6,
-   "days_left": 6.4,
-   "entrants": 106559,
+   "days_elapsed": 8.6,
+   "days_left": 5.4,
+   "entrants": 116111,
    "entrants_projection": {
-    "projected": 144104,
-    "low": 136077,
-    "high": 152560,
+    "projected": 148098,
+    "low": 141573,
+    "high": 156451,
     "events": 7
    },
    "wr_ms": 63416,
    "wr_holder": "ran251087",
    "gold_now_ms": 65318,
-   "top100_spread_pct": 0.62,
+   "top100_spread_pct": 0.607,
    "strong_drivers_posted": [
     "AT__1826",
     "MetalGear9493",
@@ -38,12 +38,54 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 63400,
-    "gold_ms": 65302,
-    "gold_fast_ms": 65189,
+    "final_wr_ms": 63399,
+    "gold_ms": 65300,
+    "gold_fast_ms": 65207,
     "gold_slow_ms": 65318,
-    "final_wr_fast_ms": 63291,
+    "final_wr_fast_ms": 63308,
     "final_wr_slow_ms": 63416,
+    "method": "history: time elapsed + top drivers + top-100 spread"
+   }
+  },
+  {
+   "event_id": 15482,
+   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15482/",
+   "track": "Autódromo de Interlagos",
+   "category": "circuit",
+   "car": "HRC Prelude Gr.3",
+   "starts": "2026-12-11T18:00:00+11:00",
+   "ends": "2026-12-28T01:59:59+11:00",
+   "days_elapsed": 0.6,
+   "days_left": 15.7,
+   "entrants": 20173,
+   "entrants_projection": {
+    "projected": 106445,
+    "low": 99807,
+    "high": 115130,
+    "events": 6
+   },
+   "wr_ms": 90868,
+   "wr_holder": "ZETA_Suzuki",
+   "gold_now_ms": 93594,
+   "top100_spread_pct": 0.766,
+   "strong_drivers_posted": [
+    "Falcon_Naifx",
+    "HeAvN_-",
+    "NRG_Simon74",
+    "SFE_Damian",
+    "VSR_Symin",
+    "Vitality_Kaj",
+    "furunomaru"
+   ],
+   "strong_drivers_total": 25,
+   "regular_event": false,
+   "predicted": {
+    "final_wr_ms": 90868,
+    "gold_ms": 93594,
+    "gold_fast_ms": 93394,
+    "gold_slow_ms": 93594,
+    "final_wr_fast_ms": 90674,
+    "final_wr_slow_ms": 90868,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -55,19 +97,19 @@
    "car": "BMW 2002 Turbo '74",
    "starts": "2026-12-10T18:00:00+11:00",
    "ends": "2026-12-24T17:59:59+11:00",
-   "days_elapsed": 0.6,
-   "days_left": 13.4,
-   "entrants": 31501,
+   "days_elapsed": 1.6,
+   "days_left": 12.4,
+   "entrants": 55945,
    "entrants_projection": {
-    "projected": 166218,
-    "low": 155853,
-    "high": 179780,
+    "projected": 165247,
+    "low": 157318,
+    "high": 181800,
     "events": 6
    },
-   "wr_ms": 45374,
-   "wr_holder": "MYTEAM-Punisher",
-   "gold_now_ms": 46735,
-   "top100_spread_pct": 1.3,
+   "wr_ms": 45355,
+   "wr_holder": "DoodleAM",
+   "gold_now_ms": 46715,
+   "top100_spread_pct": 1.094,
    "strong_drivers_posted": [
     "AT__1826",
     "DoodleAM",
@@ -76,12 +118,12 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 45308,
-    "gold_ms": 46667,
-    "gold_fast_ms": 46568,
-    "gold_slow_ms": 46735,
-    "final_wr_fast_ms": 45212,
-    "final_wr_slow_ms": 45374,
+    "final_wr_ms": 45309,
+    "gold_ms": 46668,
+    "gold_fast_ms": 46577,
+    "gold_slow_ms": 46715,
+    "final_wr_fast_ms": 45221,
+    "final_wr_slow_ms": 45355,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
