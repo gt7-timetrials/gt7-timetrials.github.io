@@ -19,6 +19,8 @@ Super License tests: keep it simple, and only take on what one person can look a
          count of top-rated drivers who have set a time, no projected final entrants; no prediction scorecard on Past
          trials, whose tab now comes after Circuit Experience. Kept, by the owner's choice: the medal table with Safe
          target, the gold-over-time chart, and the past trials list as it was. The predictions still run (At finish).
+   - [x] **100 installs on Google Play** (10 December 2026), mostly from Play search; about 3 a day again after a
+         slower week, and daily users averaging 4.2 over 28 days, with regular days of 5 to 9 (people come back).
    - [ ] **Next: update the Google Play listing** (the English draft of 5 December gives daily races and Circuit
         Experience more weight; it still reads like the first public listing), with its six translations, the site's
         subtitle and description, and the About page.
