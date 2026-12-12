@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:37:36.574703+00:00",
+ "generated_at": "2026-12-12T11:20:13.984605+00:00",
  "history_events": 210,
  "snapshot_events": 8,
  "historical_entrants": {
@@ -17,14 +17,14 @@
    "car": "Mitsubishi Lancer Evolution VIII MR GSR '04",
    "starts": "2026-12-03T18:00:00+11:00",
    "ends": "2026-12-17T17:59:59+11:00",
-   "days_elapsed": 8.6,
-   "days_left": 5.4,
-   "entrants": 116111,
+   "days_elapsed": 9.2,
+   "days_left": 4.8,
+   "entrants": 121440,
    "entrants_projection": {
-    "projected": 148098,
-    "low": 141573,
-    "high": 156451,
-    "events": 7
+    "projected": 145651,
+    "low": 141321,
+    "high": 151656,
+    "events": 8
    },
    "wr_ms": 63416,
    "wr_holder": "ran251087",
@@ -38,11 +38,11 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 63399,
-    "gold_ms": 65300,
-    "gold_fast_ms": 65207,
+    "final_wr_ms": 63394,
+    "gold_ms": 65295,
+    "gold_fast_ms": 65211,
     "gold_slow_ms": 65318,
-    "final_wr_fast_ms": 63308,
+    "final_wr_fast_ms": 63312,
     "final_wr_slow_ms": 63416,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
@@ -55,19 +55,19 @@
    "car": "HRC Prelude Gr.3",
    "starts": "2026-12-11T18:00:00+11:00",
    "ends": "2026-12-28T01:59:59+11:00",
-   "days_elapsed": 0.6,
-   "days_left": 15.7,
-   "entrants": 20173,
+   "days_elapsed": 1.2,
+   "days_left": 15.2,
+   "entrants": 33317,
    "entrants_projection": {
-    "projected": 106445,
-    "low": 99807,
-    "high": 115130,
+    "projected": 175801,
+    "low": 164838,
+    "high": 190144,
     "events": 6
    },
    "wr_ms": 90868,
    "wr_holder": "ZETA_Suzuki",
    "gold_now_ms": 93594,
-   "top100_spread_pct": 0.766,
+   "top100_spread_pct": 0.618,
    "strong_drivers_posted": [
     "Falcon_Naifx",
     "HeAvN_-",
@@ -82,9 +82,9 @@
    "predicted": {
     "final_wr_ms": 90868,
     "gold_ms": 93594,
-    "gold_fast_ms": 93394,
+    "gold_fast_ms": 93412,
     "gold_slow_ms": 93594,
-    "final_wr_fast_ms": 90674,
+    "final_wr_fast_ms": 90692,
     "final_wr_slow_ms": 90868,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
@@ -97,19 +97,19 @@
    "car": "BMW 2002 Turbo '74",
    "starts": "2026-12-10T18:00:00+11:00",
    "ends": "2026-12-24T17:59:59+11:00",
-   "days_elapsed": 1.6,
-   "days_left": 12.4,
-   "entrants": 55945,
+   "days_elapsed": 2.2,
+   "days_left": 11.8,
+   "entrants": 66489,
    "entrants_projection": {
-    "projected": 165247,
-    "low": 157318,
-    "high": 181800,
-    "events": 6
+    "projected": 143753,
+    "low": 139569,
+    "high": 156943,
+    "events": 7
    },
    "wr_ms": 45355,
    "wr_holder": "DoodleAM",
    "gold_now_ms": 46715,
-   "top100_spread_pct": 1.094,
+   "top100_spread_pct": 1.001,
    "strong_drivers_posted": [
     "AT__1826",
     "DoodleAM",
@@ -118,11 +118,11 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 45309,
-    "gold_ms": 46668,
-    "gold_fast_ms": 46577,
+    "final_wr_ms": 45306,
+    "gold_ms": 46665,
+    "gold_fast_ms": 46578,
     "gold_slow_ms": 46715,
-    "final_wr_fast_ms": 45221,
+    "final_wr_fast_ms": 45222,
     "final_wr_slow_ms": 45355,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
