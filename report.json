@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:20:13.984605+00:00",
+ "generated_at": "2026-12-12T11:46:02.720093+00:00",
  "history_events": 210,
  "snapshot_events": 8,
  "historical_entrants": {
@@ -19,11 +19,11 @@
    "ends": "2026-12-17T17:59:59+11:00",
    "days_elapsed": 9.2,
    "days_left": 4.8,
-   "entrants": 121440,
+   "entrants": 121675,
    "entrants_projection": {
-    "projected": 145651,
-    "low": 141321,
-    "high": 151656,
+    "projected": 145933,
+    "low": 141594,
+    "high": 151949,
     "events": 8
    },
    "wr_ms": 63416,
@@ -56,12 +56,12 @@
    "starts": "2026-12-11T18:00:00+11:00",
    "ends": "2026-12-28T01:59:59+11:00",
    "days_elapsed": 1.2,
-   "days_left": 15.2,
-   "entrants": 33317,
+   "days_left": 15.1,
+   "entrants": 33790,
    "entrants_projection": {
-    "projected": 175801,
-    "low": 164838,
-    "high": 190144,
+    "projected": 178297,
+    "low": 167178,
+    "high": 192843,
     "events": 6
    },
    "wr_ms": 90868,
@@ -99,17 +99,17 @@
    "ends": "2026-12-24T17:59:59+11:00",
    "days_elapsed": 2.2,
    "days_left": 11.8,
-   "entrants": 66489,
+   "entrants": 66936,
    "entrants_projection": {
-    "projected": 143753,
-    "low": 139569,
-    "high": 156943,
+    "projected": 144719,
+    "low": 140507,
+    "high": 157998,
     "events": 7
    },
    "wr_ms": 45355,
    "wr_holder": "DoodleAM",
    "gold_now_ms": 46715,
-   "top100_spread_pct": 1.001,
+   "top100_spread_pct": 0.994,
    "strong_drivers_posted": [
     "AT__1826",
     "DoodleAM",
@@ -118,8 +118,8 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 45306,
-    "gold_ms": 46665,
+    "final_wr_ms": 45307,
+    "gold_ms": 46666,
     "gold_fast_ms": 46578,
     "gold_slow_ms": 46715,
     "final_wr_fast_ms": 45222,
