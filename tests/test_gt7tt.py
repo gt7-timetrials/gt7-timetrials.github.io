@@ -643,6 +643,8 @@ class UiTest(unittest.TestCase):
             s1 = os.path.join(self.HERE, "fixtures", "license_s1_attempt.csv")
             multi = os.path.join(tmp, "s1_four_laps.csv")
             four_laps(s1, multi)
+            better = os.path.join(tmp, "s1_getting_better.csv")
+            four_laps(s1, better, (50, 45, 3, 0))
             root = os.path.join(self.HERE, "..")
             main, where = main_app_methods(root)
             if os.environ.get("GITHUB_ACTIONS"):  # on GitHub, main must be there: otherwise this checks nothing
@@ -651,7 +653,7 @@ class UiTest(unittest.TestCase):
                 current = bridge_methods(f.read())
             apps = json.dumps({"main": main, "mainFrom": where, "first": FIRST_PLAY_APP, "current": current})
             r = subprocess.run(["node", os.path.join(self.HERE, "test_ui.js"), f"http://127.0.0.1:{server.server_port}/",
-                                s1, multi, apps], capture_output=True, text=True, timeout=300, env=node_env())
+                                s1, multi, apps, better], capture_output=True, text=True, timeout=300, env=node_env())
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         finally:
             server.shutdown()
@@ -659,8 +661,9 @@ class UiTest(unittest.TestCase):
             http.server.SimpleHTTPRequestHandler.log_message = handler_log
 
 
-def four_laps(src, dst):
-    """The S-1 attempt driven four times in a row; the third time 0.33 s slower over a stretch of the run."""
+def four_laps(src, dst, extras=(0, 0, 20, 0)):
+    """The S-1 attempt driven four times in a row, each slower by its extra (in 1/60 s) over a stretch of the run: by
+    default the third one, by 0.33 s."""
     with open(src, newline="") as f:
         rows = list(csv.DictReader(f))
     fields = list(rows[0].keys())
@@ -670,7 +673,7 @@ def four_laps(src, dst):
     p0, n = int(lap[0]["packet_id"]), len(lap)
     out, offset, last_ms = [dict(r) for r in rows[:first]], 0, -1
     for k in range(4):
-        extra = 20 if k == 2 else 0  # a third of a second lost over 60 packets, half way round
+        extra = extras[k]  # lost from half way round, 1/60 s every 3 packets
         for i, r in enumerate(lap):
             r = dict(r)
             slow = min(extra, max(0, (i - n // 2) // 3)) if extra else 0

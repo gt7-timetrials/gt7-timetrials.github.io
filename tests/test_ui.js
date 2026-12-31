@@ -3,7 +3,7 @@
 // website; and in this checkout's app, with audio cues. The apps are stand-ins for window.GT7App that record what
 // the page asks of them. Run by tests/test_gt7tt.py (UiTest), which builds the site and serves it, and reads each
 // app's bridge methods (name -> numbers of arguments) from its Java code:
-//   node tests/test_ui.js <site url> <S-1 recording.csv> <4-lap S-1 recording.csv> <apps.json>
+//   node tests/test_ui.js <site url> <S-1 recording.csv> <4-lap S-1 recording.csv> <apps.json> <the same, getting faster.csv>
 //   apps.json: { main, mainFrom, first, current }
 const { chromium, devices } = require("playwright");
 const assert = require("assert");
@@ -11,7 +11,7 @@ const fs = require("fs");
 const { keysInCode, nonLiteralCalls, keysOnPage } = require("./i18n_keys.js");
 const ES = require("../site/lang/es.js");
 
-const [url, s1File, multiFile, appsJson] = process.argv.slice(2);
+const [url, s1File, multiFile, appsJson, betterFile] = process.argv.slice(2);
 const s1 = fs.readFileSync(s1File, "utf8");
 const APPS = JSON.parse(appsJson);
 
@@ -382,6 +382,7 @@ function standIn({ withCues, csv }) {
     const across = await c.locator(".across").innerText();
     assert.match(across, /Across your 4 laps/);
     assert.match(across, /Least consistent/, "one lap was slower in one section");
+    assert.strictEqual(await c.locator(".progress-box").count(), 0, "not getting faster: nothing about what's getting better");
     const n = await c.locator(".across .sh-corner").last().getAttribute("data-n");
     await c.locator(`.chip[data-n="${n}"]`).click();
     assert.ok(await c.locator(".corner-detail").evaluate(d => d.classList.contains("open")), "the corner's panel opens");
@@ -395,6 +396,24 @@ function standIn({ withCues, csv }) {
     await c.locator(".lap-btn").nth(0).click();
     await c.locator(".coach-summary").waitFor();
     assert.strictEqual(await c.locator(".chip.selected").getAttribute("data-n"), n, "choosing a lap at the top too");
+    await p.context().close();
+  }
+
+  // a session that gets faster: one folded line, with the corner that gained and the one that hasn't yet
+  {
+    const p = await page(null);
+    await p.locator('input.license-file[data-i="0"]').setInputFiles(betterFile);
+    const box = coach(p).locator(".progress-box");
+    await box.waitFor();
+    assert.match(await box.locator("summary").innerText(), /What's getting better: 0\.8 s faster than when you started/);
+    assert.ok(!await box.locator("ul").first().isVisible(), "folded at first");
+    await box.locator("summary").click();
+    assert.match(await box.innerText(), /Corner \d+ 0\.\d\d s gained[\s\S]*Not moving yet[\s\S]*Corner \d+ you lost \d\.\d\d s here in the first half/);
+    await coach(p).locator(".lap-btn").nth(0).click();
+    assert.ok(await box.locator("ul").first().isVisible(), "still open for another lap");
+    const n = await box.locator(".sh-corner").last().getAttribute("data-n");
+    await box.locator(".sh-corner").last().click();
+    assert.strictEqual(await coach(p).locator(".chip.selected").getAttribute("data-n"), n, "a tap opens the corner");
     await p.context().close();
   }
 

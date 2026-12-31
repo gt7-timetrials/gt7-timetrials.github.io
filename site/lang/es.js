@@ -916,6 +916,40 @@ const I18N_ES = {
     "Una vuelta real de contrarreloj con el {car} en {track}, comparada con la de {driver}, una de las más rápidas. Léela como si fuera tuya.",
   "Could not load the sample lap.":
     "No se ha podido cargar la vuelta de ejemplo.",
+  "The biggest part of the gain came from braking.":
+    "La mayor parte de la mejora viene de la frenada.",
+  "The biggest part of the gain came from the exits.":
+    "La mayor parte de la mejora viene de las salidas.",
+  "The biggest part of the gain came on the straights.":
+    "La mayor parte de la mejora viene de las rectas.",
+  "The biggest part of the gain came from your line.":
+    "La mayor parte de la mejora viene de tu trazada.",
+  "braking {m} m later":
+    "frenas {m} m más tarde",
+  "braking {m} m earlier":
+    "frenas {m} m antes",
+  "back on the throttle {m} m later":
+    "vuelves a acelerar {m} m más tarde",
+  "back on the throttle {m} m earlier":
+    "vuelves a acelerar {m} m antes",
+  "full throttle {m} m later":
+    "a fondo {m} m más tarde",
+  "full throttle {m} m earlier":
+    "a fondo {m} m antes",
+  "slowest speed {a} → {b} km/h":
+    "velocidad mínima {a} → {b} km/h",
+  "exit speed {a} → {b} km/h":
+    "velocidad de salida {a} → {b} km/h",
+  "What's getting better: <b>{s} s faster</b> than when you started":
+    "En qué estás mejorando: <b>{s} s más rápido</b> que al empezar",
+  "{s} s gained":
+    "{s} s ganados",
+  "Not moving yet":
+    "Todavía sin avances",
+  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
+    "perdiste {a} s aquí en la primera mitad y {b} s en la segunda. Prueba algo distinto: toca la curva para ver sus consejos.",
+  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
+    "La media de tus primeras vueltas frente a la de las últimas, mitad y mitad. Las vueltas que parecen recortadas, o con un trompo o choque, no cuentan.",
 };
 (globalThis.I18N_TABLES ||= {}).es = I18N_ES;
 if (typeof module !== "undefined") module.exports = I18N_ES;

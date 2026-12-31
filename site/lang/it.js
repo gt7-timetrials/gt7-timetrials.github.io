@@ -915,6 +915,40 @@ const I18N_IT = {
     "Un vero giro di prova a tempo con la {car} a {track}, confrontato con quello di {driver}, uno dei più veloci. Leggilo come se fosse il tuo.",
   "Could not load the sample lap.":
     "Impossibile caricare il giro di esempio.",
+  "The biggest part of the gain came from braking.":
+    "La parte maggiore del miglioramento viene dalla frenata.",
+  "The biggest part of the gain came from the exits.":
+    "La parte maggiore del miglioramento viene dalle uscite.",
+  "The biggest part of the gain came on the straights.":
+    "La parte maggiore del miglioramento viene dai rettilinei.",
+  "The biggest part of the gain came from your line.":
+    "La parte maggiore del miglioramento viene dalla traiettoria.",
+  "braking {m} m later":
+    "freni {m} m più tardi",
+  "braking {m} m earlier":
+    "freni {m} m prima",
+  "back on the throttle {m} m later":
+    "di nuovo sul gas {m} m più tardi",
+  "back on the throttle {m} m earlier":
+    "di nuovo sul gas {m} m prima",
+  "full throttle {m} m later":
+    "pieno gas {m} m più tardi",
+  "full throttle {m} m earlier":
+    "pieno gas {m} m prima",
+  "slowest speed {a} → {b} km/h":
+    "velocità minima {a} → {b} km/h",
+  "exit speed {a} → {b} km/h":
+    "velocità in uscita {a} → {b} km/h",
+  "What's getting better: <b>{s} s faster</b> than when you started":
+    "Cosa sta migliorando: <b>{s} s più veloce</b> di quando hai iniziato",
+  "{s} s gained":
+    "{s} s guadagnati",
+  "Not moving yet":
+    "Ancora nessun progresso",
+  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
+    "qui hai perso {a} s nella prima metà e {b} s nella seconda. Prova qualcosa di diverso: tocca la curva per vedere i consigli.",
+  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
+    "La media dei tuoi primi giri contro quella degli ultimi, metà e metà. I giri che sembrano tagliati, o con un testacoda o un incidente, non contano.",
 };
 (globalThis.I18N_TABLES ||= {}).it = I18N_IT;
 if (typeof module !== "undefined") module.exports = I18N_IT;

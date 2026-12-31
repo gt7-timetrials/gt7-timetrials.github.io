@@ -915,6 +915,40 @@ const I18N_ZH = {
     "这是驾驶 {car} 在 {track} 跑出的一个真实计时赛圈，与最快的圈之一（{driver}）对比。把它当成你自己的圈来看。",
   "Could not load the sample lap.":
     "无法加载示例圈。",
+  "The biggest part of the gain came from braking.":
+    "提升最多的部分来自刹车。",
+  "The biggest part of the gain came from the exits.":
+    "提升最多的部分来自出弯。",
+  "The biggest part of the gain came on the straights.":
+    "提升最多的部分来自直道。",
+  "The biggest part of the gain came from your line.":
+    "提升最多的部分来自走线。",
+  "braking {m} m later":
+    "刹车晚 {m} m",
+  "braking {m} m earlier":
+    "刹车早 {m} m",
+  "back on the throttle {m} m later":
+    "重新给油晚 {m} m",
+  "back on the throttle {m} m earlier":
+    "重新给油早 {m} m",
+  "full throttle {m} m later":
+    "全油门晚 {m} m",
+  "full throttle {m} m earlier":
+    "全油门早 {m} m",
+  "slowest speed {a} → {b} km/h":
+    "最低速度 {a} → {b} km/h",
+  "exit speed {a} → {b} km/h":
+    "出弯速度 {a} → {b} km/h",
+  "What's getting better: <b>{s} s faster</b> than when you started":
+    "正在进步：比刚开始时<b>快 {s} s</b>",
+  "{s} s gained":
+    "快了 {s} s",
+  "Not moving yet":
+    "尚无进展",
+  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
+    "你在这里前半段损失 {a} s，后半段损失 {b} s。换一种方式试试：点击弯道查看建议。",
+  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
+    "前半部分圈与后半部分圈的平均值对比。疑似抄近道的圈，以及有打滑或碰撞的圈不计入。",
 };
 (globalThis.I18N_TABLES ||= {}).zh = I18N_ZH;
 if (typeof module !== "undefined") module.exports = I18N_ZH;

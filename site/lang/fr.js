@@ -915,6 +915,40 @@ const I18N_FR = {
     "Un vrai tour de contre-la-montre en {car} sur {track}, comparé à celui de {driver}, l'un des plus rapides. Lis-le comme si c'était le tien.",
   "Could not load the sample lap.":
     "Impossible de charger le tour d'exemple.",
+  "The biggest part of the gain came from braking.":
+    "La plus grande part du gain vient du freinage.",
+  "The biggest part of the gain came from the exits.":
+    "La plus grande part du gain vient des sorties de virage.",
+  "The biggest part of the gain came on the straights.":
+    "La plus grande part du gain vient des lignes droites.",
+  "The biggest part of the gain came from your line.":
+    "La plus grande part du gain vient de ta trajectoire.",
+  "braking {m} m later":
+    "freinage {m} m plus tard",
+  "braking {m} m earlier":
+    "freinage {m} m plus tôt",
+  "back on the throttle {m} m later":
+    "remise des gaz {m} m plus tard",
+  "back on the throttle {m} m earlier":
+    "remise des gaz {m} m plus tôt",
+  "full throttle {m} m later":
+    "plein gaz {m} m plus tard",
+  "full throttle {m} m earlier":
+    "plein gaz {m} m plus tôt",
+  "slowest speed {a} → {b} km/h":
+    "vitesse minimale {a} → {b} km/h",
+  "exit speed {a} → {b} km/h":
+    "vitesse de sortie {a} → {b} km/h",
+  "What's getting better: <b>{s} s faster</b> than when you started":
+    "Ce qui s'améliore : <b>{s} s plus rapide</b> qu'au début",
+  "{s} s gained":
+    "{s} s gagnées",
+  "Not moving yet":
+    "Pas encore de progrès",
+  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
+    "tu as perdu {a} s ici dans la première moitié et {b} s dans la seconde. Essaie autre chose : touche le virage pour voir ses conseils.",
+  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
+    "La moyenne de tes premiers tours face à celle des derniers, moitié-moitié. Les tours qui semblent coupés, ou avec un tête-à-queue ou un accident, ne comptent pas.",
 };
 (globalThis.I18N_TABLES ||= {}).fr = I18N_FR;
 if (typeof module !== "undefined") module.exports = I18N_FR;

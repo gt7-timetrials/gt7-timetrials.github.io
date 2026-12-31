@@ -915,6 +915,40 @@ const I18N_DE = {
     "Eine echte Zeitrennen-Runde im {car} auf {track}, verglichen mit der von {driver}, einer der schnellsten. Lies sie so, als wäre es deine.",
   "Could not load the sample lap.":
     "Die Beispielrunde konnte nicht geladen werden.",
+  "The biggest part of the gain came from braking.":
+    "Der größte Teil des Gewinns kommt vom Bremsen.",
+  "The biggest part of the gain came from the exits.":
+    "Der größte Teil des Gewinns kommt von den Kurvenausgängen.",
+  "The biggest part of the gain came on the straights.":
+    "Der größte Teil des Gewinns kommt von den Geraden.",
+  "The biggest part of the gain came from your line.":
+    "Der größte Teil des Gewinns kommt von deiner Linie.",
+  "braking {m} m later":
+    "{m} m später gebremst",
+  "braking {m} m earlier":
+    "{m} m früher gebremst",
+  "back on the throttle {m} m later":
+    "{m} m später wieder am Gas",
+  "back on the throttle {m} m earlier":
+    "{m} m früher wieder am Gas",
+  "full throttle {m} m later":
+    "{m} m später Vollgas",
+  "full throttle {m} m earlier":
+    "{m} m früher Vollgas",
+  "slowest speed {a} → {b} km/h":
+    "Mindesttempo {a} → {b} km/h",
+  "exit speed {a} → {b} km/h":
+    "Tempo am Ausgang {a} → {b} km/h",
+  "What's getting better: <b>{s} s faster</b> than when you started":
+    "Was besser wird: <b>{s} s schneller</b> als am Anfang",
+  "{s} s gained":
+    "{s} s gewonnen",
+  "Not moving yet":
+    "Noch kein Fortschritt",
+  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
+    "hier hast du in der ersten Hälfte {a} s verloren und in der zweiten {b} s. Probier etwas anderes: Tippe auf die Kurve, um die Tipps zu sehen.",
+  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
+    "Der Durchschnitt deiner ersten Runden gegen den deiner letzten, halb und halb. Runden, die abgekürzt aussehen oder einen Dreher oder Unfall haben, zählen nicht.",
 };
 (globalThis.I18N_TABLES ||= {}).de = I18N_DE;
 if (typeof module !== "undefined") module.exports = I18N_DE;

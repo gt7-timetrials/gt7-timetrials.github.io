@@ -915,6 +915,40 @@ const I18N_JA = {
     "{track}を{car}で走った実際のタイムトライアルのラップを、トップクラスに速い{driver}のラップと比較しています。自分のラップだと思って見てみてください。",
   "Could not load the sample lap.":
     "サンプルラップを読み込めませんでした。",
+  "The biggest part of the gain came from braking.":
+    "短縮の最も大きな部分はブレーキングによるものです。",
+  "The biggest part of the gain came from the exits.":
+    "短縮の最も大きな部分は立ち上がりによるものです。",
+  "The biggest part of the gain came on the straights.":
+    "短縮の最も大きな部分はストレートによるものです。",
+  "The biggest part of the gain came from your line.":
+    "短縮の最も大きな部分はライン取りによるものです。",
+  "braking {m} m later":
+    "ブレーキが {m} m 遅く",
+  "braking {m} m earlier":
+    "ブレーキが {m} m 早く",
+  "back on the throttle {m} m later":
+    "アクセル再開が {m} m 遅く",
+  "back on the throttle {m} m earlier":
+    "アクセル再開が {m} m 早く",
+  "full throttle {m} m later":
+    "全開が {m} m 遅く",
+  "full throttle {m} m earlier":
+    "全開が {m} m 早く",
+  "slowest speed {a} → {b} km/h":
+    "最低速度 {a} → {b} km/h",
+  "exit speed {a} → {b} km/h":
+    "立ち上がりの速度 {a} → {b} km/h",
+  "What's getting better: <b>{s} s faster</b> than when you started":
+    "良くなっている点: 走り始めより <b>{s} s 速く</b>なりました",
+  "{s} s gained":
+    "{s} s 短縮",
+  "Not moving yet":
+    "まだ変わっていない所",
+  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
+    "ここでのロスは前半 {a} s、後半 {b} s です。違う走り方を試してみましょう。コーナーをタップするとアドバイスが見られます。",
+  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
+    "前半のラップと後半のラップの平均を比べています。コースをカットしたと思われるラップや、スピン・クラッシュのあるラップは除いています。",
 };
 (globalThis.I18N_TABLES ||= {}).ja = I18N_JA;
 if (typeof module !== "undefined") module.exports = I18N_JA;

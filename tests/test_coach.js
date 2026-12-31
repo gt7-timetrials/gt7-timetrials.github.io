@@ -159,6 +159,25 @@ assert.ok(selfClose.includes("cl-same") && !/<circle class="cl-diff[^>]*cx=/.tes
   }
 }
 
+// What's getting better over a session: only when it's clearly faster, and what a corner's gain came with only if it
+// moved towards the reference. Corner 1 gains (full throttle earlier, like the reference; its slowest speed moves away
+// from it), corner 2 costs the same all session, corner 3 costs little.
+{
+  const run = (lapMs, lost, fullGas, minSpeed) => ({ lapMs, themes: { braking: lost[0], exit: 0.1, straight: 0.1, line: 0.1 },
+    corners: lost.map((x, i) => ({ n: i + 1, lost: x, ref: { fullGas: 500, minSpeed: 100 }, me: { fullGas: i ? 520 : fullGas, minSpeed: i ? 99 : minSpeed } })) });
+  const early = [run(91000, [1, 0.5, 0.1], 530, 98), run(91100, [1.1, 0.48, 0.1], 532, 98)];
+  const late = [run(90300, [0.4, 0.49, 0.1], 505, 90), run(90200, [0.3, 0.5, 0.1], 503, 90)];
+  const p = Coach.progressOf([...early, ...late]);
+  assert.ok(Math.abs(p.gained - 0.8) < 1e-9);
+  assert.deepStrictEqual(p.better.map(c => [c.n, c.causes.map(x => x.key)]), [[1, ["fullGas"]]]);
+  assert.strictEqual(p.theme, "braking");
+  assert.strictEqual(p.stuck.n, 2, "costly and hardly changed; not corner 3, which costs little");
+  assert.strictEqual(Coach.progressOf([...late, ...early]), null, "slower: nothing said");
+  assert.strictEqual(Coach.progressOf([early[0], late[0], late[1]]), null, "needs 4 laps");
+  assert.strictEqual(Coach.progressOf([run(95000, [5, 0.5, 0.1], 530, 98), late[0], late[1], late[0]]), null, "one slow first lap isn't progress");
+  console.log("progress ok");
+}
+
 // only telemetry.py recordings are accepted; anything else gets its own message
 assert.ok(Coach.isRecording(read("tests/fixtures/telemetry_lap.csv")));
 ["", "hello\nworld", "Time,Speed,Throttle\n0,100,50", "\u0089PNG\r\n\u001a\n"].forEach(t => assert.ok(!Coach.isRecording(t), JSON.stringify(t)));
