@@ -409,8 +409,8 @@ const I18N_ZH = {
     "<b>顶部一行</b>是你的圈速与参考圈的对比，以及两者之间的总时间差。",
   "<b>The map</b> colours each section by how much slower you are there than the reference: green is close, yellow and red are where the time goes. Start with the red ones.":
     "<b>地图</b>按你在每个区段比参考圈慢多少来着色：绿色表示接近，黄色和红色是丢时间的地方。先从红色区段开始。",
-  "<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see the same corner on each. With 3 or more laps, <b>Across your laps</b> shows where you lose most on average and where you're least consistent.":
-    "<b>不止一圈？</b>在顶部选择一圈，或在弯道面板中用 ‹ › 逐圈切换，查看每圈的同一个弯道。有 3 圈或以上时，<b>各圈汇总</b>会显示你平均损失最多和最不稳定的地方。",
+  "<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see the same corner on each. With 3 or more laps, <b>Across your laps</b> shows which corners to work on and, as you get faster, what to keep doing.":
+    "<b>不止一圈？</b>在顶部选择一圈，或在弯道面板中用 ‹ › 逐圈切换，查看每圈的同一个弯道。有 3 圈或以上时，<b>各圈汇总</b>会显示哪些弯道需要改进，以及在你变快时应该继续保持什么。",
   "How to read this":
     "如何解读",
   "Got it":
@@ -467,14 +467,6 @@ const I18N_ZH = {
     "第 {n} 弯",
   "Across your {n} laps":
     "{n} 圈汇总",
-  "Most time to gain":
-    "最大提升空间",
-  "you lose {s} s on average":
-    "平均损失 {s} s",
-  "Least consistent":
-    "最不稳定",
-  "your time here varies by ±{s} s":
-    "你在这里的时间波动 ±{s} s",
   "Your best time in each section adds up to <b>{ideal}</b>{faster}. Laps that look cut, or with a spin or crash, are left out.":
     "你在每个区段的最佳时间加起来为 <b>{ideal}</b>{faster}。看起来切弯，或有打转、碰撞的圈不计入。",
   ", {gap} faster than your best lap ({best})":
@@ -915,14 +907,6 @@ const I18N_ZH = {
     "这是驾驶 {car} 在 {track} 跑出的一个真实计时赛圈，与最快的圈之一（{driver}）对比。把它当成你自己的圈来看。",
   "Could not load the sample lap.":
     "无法加载示例圈。",
-  "The biggest part of the gain came from braking.":
-    "提升最多的部分来自刹车。",
-  "The biggest part of the gain came from the exits.":
-    "提升最多的部分来自出弯。",
-  "The biggest part of the gain came on the straights.":
-    "提升最多的部分来自直道。",
-  "The biggest part of the gain came from your line.":
-    "提升最多的部分来自走线。",
   "braking {m} m later":
     "刹车晚 {m} m",
   "braking {m} m earlier":
@@ -939,16 +923,24 @@ const I18N_ZH = {
     "最低速度 {a} → {b} km/h",
   "exit speed {a} → {b} km/h":
     "出弯速度 {a} → {b} km/h",
-  "What's getting better: <b>{s} s faster</b> than when you started":
-    "正在进步：比刚开始时<b>快 {s} s</b>",
   "{s} s gained":
     "快了 {s} s",
-  "Not moving yet":
+  "Across your {n} laps: {s} s faster than when you started":
+    "{n} 圈汇总：比刚开始时快 {s} s",
+  "Work on":
+    "需要改进",
+  "Keep doing":
+    "继续保持",
+  "most time to gain, {s} s a lap":
+    "最大提升空间，每圈 {s} s",
+  "not moving yet":
     "尚无进展",
-  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
-    "你在这里前半段损失 {a} s，后半段损失 {b} s。换一种方式试试：点击弯道查看建议。",
-  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
-    "前半部分圈与后半部分圈的平均值对比。疑似抄近道的圈，以及有打滑或碰撞的圈不计入。",
+  "not moving yet, {a} s then {b} s":
+    "尚无进展，先 {a} s，后 {b} s",
+  "least consistent, varies by ±{s} s":
+    "最不稳定，波动 ±{s} s",
+  "Faster means your later laps against your first ones, half and half, on average.":
+    "“快”是指后半部分圈与前半部分圈的平均值对比。",
 };
 (globalThis.I18N_TABLES ||= {}).zh = I18N_ZH;
 if (typeof module !== "undefined") module.exports = I18N_ZH;

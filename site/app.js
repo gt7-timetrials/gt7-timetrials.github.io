@@ -224,18 +224,16 @@ async function compareLap(e, file, out, save) {
       return;
     }
     out._corner = null; // a new recording: start from its worst corner
-    out._progressOpen = false;
     counted();
     sampleDone(); // they have their own laps now
     const across = Coach.acrossLaps(ref, choices.laps, tipWho(e)); // with 3+ clean laps
-    const progress = Coach.progress(ref, choices.laps, tipWho(e)); // with 4+ clean laps, if they get faster
     const themesAll = Coach.themesAcross(ref, choices.laps); // with 2+ clean laps
     // the fastest lap that doesn't look like a cut corner, unless the player picks another one
     const show = i => {
       const lap = choices.laps[i].lap, res = Coach.analyse(ref, lap, tipWho(e));
       if (res.error) { out.innerHTML = `<p class="miss">${res.error}</p>`; return; }
       // a time trial with free car choice: another car than the reference's is normal, so no warning
-      renderComparison(out, res, e, !e.free_choice && lap.car_code !== ref.car_code, { ...choices, chosen: i, show, across, progress, themesAll }, save);
+      renderComparison(out, res, e, !e.free_choice && lap.car_code !== ref.car_code, { ...choices, chosen: i, show, across, themesAll }, save);
     };
     show(choices.pick);
   } catch (err) {
@@ -565,8 +563,8 @@ const GUIDE_STEPS = `<ol>
       steering drawn against the reference's. <b>Tap anywhere else on the track</b> to zoom in on that stretch (about 3
       seconds of driving): the line and charts, without tips.`)}</li>
     <li>${tr(`<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see
-      the same corner on each. With 3 or more laps, <b>Across your laps</b> shows where you lose most on average and
-      where you're least consistent.`)}</li>
+      the same corner on each. With 3 or more laps, <b>Across your laps</b> shows which corners to work on and, as you
+      get faster, what to keep doing.`)}</li>
   </ol>`;
 function guide() {
   try { if (localStorage.getItem(GUIDE_SEEN)) return ""; } catch (err) { /* no storage: show it */ }
@@ -721,21 +719,8 @@ function lapPicker(p) {
   return html;
 }
 
-// With 3 or more clean laps: where the time goes on average, where it varies most, and the best sections added up.
-function acrossLaps(a) {
-  if (!a) return "";
-  const corner = n => `<button type="button" class="sh-corner" data-n="${n}">${tr("Corner {n}", { n })}</button>`;
-  const list = (items, text) => `<ul>${items.map(x => `<li>${corner(x.n)} ${text(x)}</li>`).join("")}</ul>`;
-  return `<div class="across"><h4>${tr("Across your {n} laps", { n: a.laps })}</h4>
-    ${a.gain.length ? `<p class="across-head">${tr("Most time to gain")}</p>${list(a.gain, x => tr("you lose {s} s on average", { s: x.avg.toFixed(2) }))}` : ""}
-    ${a.varies.length ? `<p class="across-head">${tr("Least consistent")}</p>${list(a.varies, x => tr("your time here varies by ±{s} s", { s: x.sd.toFixed(2) }))}` : ""}
-    <p class="hint">${tr("Your best time in each section adds up to <b>{ideal}</b>{faster}. Laps that look cut, or with a spin or crash, are left out.", { ideal: fmt(a.idealMs),
-      faster: a.idealMs < a.bestMs ? tr(", {gap} faster than your best lap ({best})", { gap: secs(a.bestMs - a.idealMs), best: fmt(a.bestMs) }) : "" })}</p></div>`;
-}
-
-// What's getting better over the recording, and the corner that isn't yet (coach.js progress): one folded line.
-const PROGRESS_THEMES = () => ({ braking: tr("The biggest part of the gain came from braking."), exit: tr("The biggest part of the gain came from the exits."),
-  straight: tr("The biggest part of the gain came on the straights."), line: tr("The biggest part of the gain came from your line.") });
+// With 3 or more clean laps (coach.js acrossLaps): the corners to work on, what to keep doing if they're getting faster,
+// and the best sections added up.
 function progressCause({ key, from, to }) {
   const m = Math.round(Math.abs(to - from)), a = Math.round(from), b = Math.round(to), later = to > from;
   if (key === "brakeAt") return later ? tr("braking {m} m later", { m }) : tr("braking {m} m earlier", { m });
@@ -743,15 +728,21 @@ function progressCause({ key, from, to }) {
   if (key === "fullGas") return later ? tr("full throttle {m} m later", { m }) : tr("full throttle {m} m earlier", { m });
   return key === "minSpeed" ? tr("slowest speed {a} → {b} km/h", { a, b }) : tr("exit speed {a} → {b} km/h", { a, b });
 }
-function progressBox(p, open) {
-  if (!p) return "";
-  const corner = n => `<button type="button" class="sh-corner" data-n="${n}">${tr("Corner {n}", { n })}</button>`;
-  return `<details class="across progress-box"${open ? " open" : ""}><summary>${tr("What's getting better: <b>{s} s faster</b> than when you started", { s: p.gained.toFixed(1) })}</summary>
-    ${p.better.length ? `<ul>${p.better.map(c => `<li>${corner(c.n)} ${tr("{s} s gained", { s: c.gained.toFixed(2) })}${c.causes.length ? ` · ${c.causes.map(progressCause).join(" · ")}` : ""}</li>`).join("")}</ul>` : ""}
-    ${p.theme ? `<p>${PROGRESS_THEMES()[p.theme]}</p>` : ""}
-    ${p.stuck ? `<p class="across-head">${tr("Not moving yet")}</p><ul><li>${corner(p.stuck.n)} ${tr("you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.",
-      { a: p.stuck.from.toFixed(2), b: p.stuck.to.toFixed(2) })}</li></ul>` : ""}
-    <p class="hint">${tr("The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.")}</p></details>`;
+function acrossLaps(a) {
+  if (!a) return "";
+  const list = (items, text) => `<ul>${items.map(x => `<li><button type="button" class="sh-corner" data-n="${x.n}">${tr("Corner {n}", { n: x.n })}</button> ${
+    text(x).filter(Boolean).join(" · ")}</li>`).join("")}</ul>`;
+  const work = x => [x.most && tr("most time to gain, {s} s a lap", { s: x.most.toFixed(2) }),
+    x.stuck && (x.most ? tr("not moving yet") : tr("not moving yet, {a} s then {b} s", { a: x.stuck.from.toFixed(2), b: x.stuck.to.toFixed(2) })),
+    x.varies && tr("least consistent, varies by ±{s} s", { s: x.varies.toFixed(2) })];
+  const keep = x => [tr("{s} s gained", { s: x.gained.toFixed(2) }), ...x.causes.map(progressCause)];
+  return `<div class="across"><h4>${a.gained ? tr("Across your {n} laps: {s} s faster than when you started", { n: a.laps, s: a.gained.toFixed(1) })
+    : tr("Across your {n} laps", { n: a.laps })}</h4>
+    ${a.work.length ? `<p class="across-head">${tr("Work on")}</p>${list(a.work, work)}` : ""}
+    ${a.keep.length ? `<p class="across-head">${tr("Keep doing")}</p>${list(a.keep, keep)}` : ""}
+    <p class="hint">${tr("Your best time in each section adds up to <b>{ideal}</b>{faster}. Laps that look cut, or with a spin or crash, are left out.", { ideal: fmt(a.idealMs),
+      faster: a.idealMs < a.bestMs ? tr(", {gap} faster than your best lap ({best})", { gap: secs(a.bestMs - a.idealMs), best: fmt(a.bestMs) }) : "" })}${
+      a.gained ? " " + tr("Faster means your later laps against your first ones, half and half, on average.") : ""}</p></div>`;
 }
 
 // Where the time goes, by theme (coach.js themeSplit): averaged over the recording's clean laps, then for the lap
@@ -800,7 +791,6 @@ function renderComparison(out, res, e, otherCar, picker, save) {
     ${themesLapBox(res, !picker?.themesAll)}
     ${e.sample ? "" : rateLine() + guide()}
     ${acrossLaps(picker?.across)}
-    ${progressBox(picker?.progress, out._progressOpen)}
     ${guideSeen() ? "" : `<p class="hint tap-hint">${phone() ? tr("Tap a corner's number to see where you lose time, or anywhere on the track to zoom in.") : tr("Hover over or click a corner's number, or click anywhere on the track to zoom in.")}</p>`}
     <div class="coach-grid">
       <div class="map-box">${Coach.trackMap(res)}
@@ -825,8 +815,6 @@ function renderComparison(out, res, e, otherCar, picker, save) {
         <div class="detail-body"></div>
       </div>
     </div>`;
-  // folded, unless it was opened for another lap of the recording
-  out.querySelector(".progress-box")?.addEventListener("toggle", ev => { out._progressOpen = ev.target.open; });
   const detail = out.querySelector(".corner-detail"), body = detail.querySelector(".detail-body");
   const svg = out.querySelector(".trackmap");
   const who = shortWho(e);

@@ -409,8 +409,8 @@ const I18N_DE = {
     "<b>Die oberste Zeile</b> zeigt deine Runde im Vergleich zur Referenz und den Gesamtabstand.",
   "<b>The map</b> colours each section by how much slower you are there than the reference: green is close, yellow and red are where the time goes. Start with the red ones.":
     "<b>Die Karte</b> färbt jeden Abschnitt danach, wie viel langsamer du dort bist als die Referenz: Grün ist nah dran, Gelb und Rot zeigen, wo die Zeit verloren geht. Fang mit den roten an.",
-  "<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see the same corner on each. With 3 or more laps, <b>Across your laps</b> shows where you lose most on average and where you're least consistent.":
-    "<b>Mehr als eine Runde?</b> Wähle oben eine Runde oder blättere mit ‹ › im Kurvenfenster durch die Runden, um dieselbe Kurve in jeder Runde zu sehen. Ab 3 Runden zeigt <b>Über deine Runden</b>, wo du im Schnitt am meisten verlierst und wo du am wenigsten konstant bist.",
+  "<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see the same corner on each. With 3 or more laps, <b>Across your laps</b> shows which corners to work on and, as you get faster, what to keep doing.":
+    "<b>Mehr als eine Runde?</b> Wähle oben eine Runde oder blättere mit ‹ › im Kurvenfenster durch die Runden, um dieselbe Kurve in jeder Runde zu sehen. Ab 3 Runden zeigt <b>Über deine Runden</b>, an welchen Kurven du arbeiten kannst und, wenn du schneller wirst, was du beibehalten solltest.",
   "How to read this":
     "So liest du das",
   "Got it":
@@ -467,14 +467,6 @@ const I18N_DE = {
     "Kurve {n}",
   "Across your {n} laps":
     "Über deine {n} Runden",
-  "Most time to gain":
-    "Größtes Potenzial",
-  "you lose {s} s on average":
-    "du verlierst im Schnitt {s} s",
-  "Least consistent":
-    "Am wenigsten konstant",
-  "your time here varies by ±{s} s":
-    "deine Zeit hier schwankt um ±{s} s",
   "Your best time in each section adds up to <b>{ideal}</b>{faster}. Laps that look cut, or with a spin or crash, are left out.":
     "Deine Bestzeiten in den einzelnen Abschnitten ergeben zusammen <b>{ideal}</b>{faster}. Runden, die abgekürzt wirken oder einen Dreher oder Unfall enthalten, zählen nicht.",
   ", {gap} faster than your best lap ({best})":
@@ -915,14 +907,6 @@ const I18N_DE = {
     "Eine echte Zeitrennen-Runde im {car} auf {track}, verglichen mit der von {driver}, einer der schnellsten. Lies sie so, als wäre es deine.",
   "Could not load the sample lap.":
     "Die Beispielrunde konnte nicht geladen werden.",
-  "The biggest part of the gain came from braking.":
-    "Der größte Teil des Gewinns kommt vom Bremsen.",
-  "The biggest part of the gain came from the exits.":
-    "Der größte Teil des Gewinns kommt von den Kurvenausgängen.",
-  "The biggest part of the gain came on the straights.":
-    "Der größte Teil des Gewinns kommt von den Geraden.",
-  "The biggest part of the gain came from your line.":
-    "Der größte Teil des Gewinns kommt von deiner Linie.",
   "braking {m} m later":
     "{m} m später gebremst",
   "braking {m} m earlier":
@@ -939,16 +923,24 @@ const I18N_DE = {
     "Mindesttempo {a} → {b} km/h",
   "exit speed {a} → {b} km/h":
     "Tempo am Ausgang {a} → {b} km/h",
-  "What's getting better: <b>{s} s faster</b> than when you started":
-    "Was besser wird: <b>{s} s schneller</b> als am Anfang",
   "{s} s gained":
     "{s} s gewonnen",
-  "Not moving yet":
-    "Noch kein Fortschritt",
-  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
-    "hier hast du in der ersten Hälfte {a} s verloren und in der zweiten {b} s. Probier etwas anderes: Tippe auf die Kurve, um die Tipps zu sehen.",
-  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
-    "Der Durchschnitt deiner ersten Runden gegen den deiner letzten, halb und halb. Runden, die abgekürzt aussehen oder einen Dreher oder Unfall haben, zählen nicht.",
+  "Across your {n} laps: {s} s faster than when you started":
+    "Über deine {n} Runden: {s} s schneller als am Anfang",
+  "Work on":
+    "Daran arbeiten",
+  "Keep doing":
+    "Weiter so",
+  "most time to gain, {s} s a lap":
+    "größtes Potenzial, {s} s pro Runde",
+  "not moving yet":
+    "noch kein Fortschritt",
+  "not moving yet, {a} s then {b} s":
+    "noch kein Fortschritt, erst {a} s, dann {b} s",
+  "least consistent, varies by ±{s} s":
+    "am wenigsten konstant, schwankt um ±{s} s",
+  "Faster means your later laps against your first ones, half and half, on average.":
+    "Schneller heißt: der Durchschnitt deiner letzten Runden gegen den deiner ersten, halb und halb.",
 };
 (globalThis.I18N_TABLES ||= {}).de = I18N_DE;
 if (typeof module !== "undefined") module.exports = I18N_DE;

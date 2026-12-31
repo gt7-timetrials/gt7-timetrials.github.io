@@ -858,23 +858,33 @@ const Coach = (() => {
   // Close-up 1: the corner drawn to scale with both racing lines, the same way round as the lap map. Line thickness shows
   // the pedals: brake pressure from the braking point until the throttle is pressed again, throttle everywhere else
   // (thin = none, full thickness = 100%).
-  // Across a recording's clean laps (3 or more): where the time goes on average, where it varies most from lap to
-  // lap, and the "ideal lap" from each section's best time. Sections are the reference's, so they line up.
+  // A recording's clean laps together, with 3 or more: up to three corners to work on and, if the laps are clearly
+  // getting faster (progressOf), up to two to keep doing, each corner once.
+  // Work on, in this order: `most` time to gain (on the later laps if they're getting faster, so a corner that's been
+  // fixed isn't listed), `stuck` (not moving yet), `varies` (least consistent; not a corner that's clearly improving,
+  // whose times differ because of that). A corner that's more than one of these has them all on one line.
   function acrossLaps(refLap, laps, who) {
-    const runs = laps.filter(l => !l.cut && !l.incident?.length).map(l => analyse(refLap, l.lap, who)).filter(r => !r.error);
+    return acrossOf(laps.filter(l => !l.cut && !l.incident?.length).map(l => analyse(refLap, l.lap, who)).filter(r => !r.error));
+  }
+  function acrossOf(runs) {
     if (runs.length < 3 || runs.some(r => r.corners.length !== runs[0].corners.length)) return null;
+    const progress = progressOf(runs), later = progress ? runs.slice(-Math.floor(runs.length / 2)) : runs;
     const sections = runs[0].corners.map((c, i) => {
       const lost = runs.map(r => r.corners[i].lost), avg = mean(lost);
-      const sd = Math.sqrt(mean(lost.map(v => (v - avg) ** 2)));
-      return { n: c.n, avg, sd, best: Math.min(...lost) };
+      return { n: c.n, lost: mean(later.map(r => r.corners[i].lost)), sd: Math.sqrt(mean(lost.map(v => (v - avg) ** 2))), best: Math.min(...lost) };
     });
-    const top = (key, min) => sections.filter(x => x[key] >= min).sort((a, b) => b[key] - a[key]).slice(0, 3);
-    const refMs = runs[0].refMs;
+    const top = (list, key) => list.filter(x => x[key] >= 0.05).sort((a, b) => b[key] - a[key])[0];
+    const most = top(sections, "lost"), stuck = progress?.stuck;
+    const varies = top(sections.filter(x => !progress?.better.some(b => b.n === x.n)), "sd");
+    const work = [];
+    const add = (n, what) => { const w = work.find(x => x.n === n); if (w) Object.assign(w, what); else work.push({ n, ...what }); };
+    if (most) add(most.n, { most: most.lost });
+    if (stuck) add(stuck.n, { stuck: { from: stuck.from, to: stuck.to } });
+    if (varies) add(varies.n, { varies: varies.sd });
     return {
-      laps: runs.length,
-      gain: top("avg", 0.05),
-      varies: top("sd", 0.05),
-      idealMs: Math.round(refMs + 1000 * sections.reduce((a, x) => a + x.best, 0)),
+      laps: runs.length, work, gained: progress?.gained ?? null,
+      keep: (progress?.better ?? []).filter(b => !work.some(w => w.n === b.n)).slice(0, 2),
+      idealMs: Math.round(runs[0].refMs + 1000 * sections.reduce((a, x) => a + x.best, 0)),
       bestMs: Math.min(...runs.map(r => r.lapMs)),
     };
   }
@@ -891,9 +901,6 @@ const Coach = (() => {
   // an odd number the middle lap is left out). Null unless the second half is clearly faster: there's nothing to say
   // then, and never that it got worse. Clearly: twice what the laps' own variation gives.
   const PROGRESS_LAPS = 4, PROGRESS_LAP_S = 0.3, PROGRESS_CORNER_S = 0.1, STUCK_S = 0.3;
-  function progress(refLap, laps, who) {
-    return progressOf(laps.filter(l => !l.cut && !l.incident?.length).map(l => analyse(refLap, l.lap, who)).filter(r => !r.error));
-  }
   function progressOf(runs) {
     if (runs.length < PROGRESS_LAPS || runs.some(r => r.corners.length !== runs[0].corners.length)) return null;
     const half = Math.floor(runs.length / 2), first = runs.slice(0, half), second = runs.slice(-half);
@@ -914,20 +921,14 @@ const Coach = (() => {
       .filter(c => c.clear && Number.isFinite(c.ref) && Math.abs(c.to - c.ref) < Math.abs(c.from - c.ref))
       .sort((a, b) => Math.abs(b.by) / b.min - Math.abs(a.by) / a.min).slice(0, 2)
       .map(({ key, from, to }) => ({ key, from, to }));
-    const better = corners.filter(c => c.lost.clear && c.lost.by < 0).sort((a, b) => a.lost.by - b.lost.by).slice(0, 2)
+    const better = corners.filter(c => c.lost.clear && c.lost.by < 0).sort((a, b) => a.lost.by - b.lost.by)
       .map(c => ({ n: c.n, gained: -c.lost.by, causes: causes(c.i) }));
-    // the part of driving (braking, exit, straight, line) with the biggest gain, if it's a good share of all of it
-    let theme = null;
-    if (runs.every(r => r.themes)) {
-      const [k, t] = THEMES.map(k => [k, change(r => r.themes[k], 0)]).reduce((a, b) => (b[1].by < a[1].by ? b : a));
-      if (-t.by >= -0.4 * lap.by) theme = k;
-    }
     // not moving yet: still costly, and its gap closed less than half as much as the whole lap's (laps generally get
     // better, so a small gain of its own isn't enough); the most costly one
     const gap = change(r => r.corners.reduce((s, c) => s + c.lost, 0), 0), closed = c => 1 - c.to / c.from;
     const stuck = gap.to >= gap.from || gap.from <= 0 ? null : corners.filter(c => c.lost.from >= STUCK_S && c.lost.to >= STUCK_S
       && closed(c.lost) < closed(gap) / 2).sort((a, b) => b.lost.to - a.lost.to)[0];
-    return { gained: -lap.by, better, theme, stuck: stuck ? { n: stuck.n, from: stuck.lost.from, to: stuck.lost.to } : null };
+    return { gained: -lap.by, better, stuck: stuck ? { n: stuck.n, from: stuck.lost.from, to: stuck.lost.to } : null };
   }
 
   // Audio cues (the app): where the reference starts braking (dabs too), lifts without braking, and gets back on the
@@ -1276,7 +1277,7 @@ const Coach = (() => {
     return NEEDED.every(h => head.includes(h));
   }
 
-  return { parseCsv, fastestLap, lapChoices, analyse, acrossLaps, progress, progressOf, cuePoints, trackMap, cornerDetail, pointAt, spotDetail, spotWindow, spotMark, isRecording, fmtLost, useLanguage, themeBar, themesAcross };
+  return { parseCsv, fastestLap, lapChoices, analyse, acrossLaps, acrossOf, progressOf, cuePoints, trackMap, cornerDetail, pointAt, spotDetail, spotWindow, spotMark, isRecording, fmtLost, useLanguage, themeBar, themesAcross };
 })();
 
 if (typeof module !== "undefined") module.exports = Coach;

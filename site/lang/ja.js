@@ -409,8 +409,8 @@ const I18N_JA = {
     "<b>一番上の行</b>は、自分のラップとリファレンスのタイム、その合計差です。",
   "<b>The map</b> colours each section by how much slower you are there than the reference: green is close, yellow and red are where the time goes. Start with the red ones.":
     "<b>マップ</b>は各区間を、リファレンスよりどれだけ遅いかで色分けしています。緑は差が小さく、黄色と赤はタイムを失っている所です。まずは赤から。",
-  "<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see the same corner on each. With 3 or more laps, <b>Across your laps</b> shows where you lose most on average and where you're least consistent.":
-    "<b>複数ラップある場合</b>は、上でラップを選ぶか、コーナーパネルの ‹ › でラップを切り替えて、同じコーナーを各ラップで見られます。3周以上あれば、<b>全ラップの傾向</b>で平均して最もタイムを失っている所と、最もばらつきが大きい所がわかります。",
+  "<b>More than one lap?</b> Choose a lap at the top, or step through laps with ‹ › in the corner's panel to see the same corner on each. With 3 or more laps, <b>Across your laps</b> shows which corners to work on and, as you get faster, what to keep doing.":
+    "<b>複数ラップある場合</b>は、上でラップを選ぶか、コーナーパネルの ‹ › でラップを切り替えて、同じコーナーを各ラップで見られます。3周以上あれば、<b>全ラップの傾向</b>で、改善したいコーナーと、速くなってきたときに続けたいことがわかります。",
   "How to read this":
     "見方",
   "Got it":
@@ -467,14 +467,6 @@ const I18N_JA = {
     "コーナー {n}",
   "Across your {n} laps":
     "全 {n} ラップの傾向",
-  "Most time to gain":
-    "最もタイムを縮められる所",
-  "you lose {s} s on average":
-    "平均 {s} s のロス",
-  "Least consistent":
-    "最もばらつきが大きい所",
-  "your time here varies by ±{s} s":
-    "ここでのタイムのばらつき ±{s} s",
   "Your best time in each section adds up to <b>{ideal}</b>{faster}. Laps that look cut, or with a spin or crash, are left out.":
     "各区間のベストタイムを合計すると <b>{ideal}</b>{faster}。カットしたと思われるラップや、スピン・クラッシュのあるラップは除外しています。",
   ", {gap} faster than your best lap ({best})":
@@ -915,14 +907,6 @@ const I18N_JA = {
     "{track}を{car}で走った実際のタイムトライアルのラップを、トップクラスに速い{driver}のラップと比較しています。自分のラップだと思って見てみてください。",
   "Could not load the sample lap.":
     "サンプルラップを読み込めませんでした。",
-  "The biggest part of the gain came from braking.":
-    "短縮の最も大きな部分はブレーキングによるものです。",
-  "The biggest part of the gain came from the exits.":
-    "短縮の最も大きな部分は立ち上がりによるものです。",
-  "The biggest part of the gain came on the straights.":
-    "短縮の最も大きな部分はストレートによるものです。",
-  "The biggest part of the gain came from your line.":
-    "短縮の最も大きな部分はライン取りによるものです。",
   "braking {m} m later":
     "ブレーキが {m} m 遅く",
   "braking {m} m earlier":
@@ -939,16 +923,24 @@ const I18N_JA = {
     "最低速度 {a} → {b} km/h",
   "exit speed {a} → {b} km/h":
     "立ち上がりの速度 {a} → {b} km/h",
-  "What's getting better: <b>{s} s faster</b> than when you started":
-    "良くなっている点: 走り始めより <b>{s} s 速く</b>なりました",
   "{s} s gained":
     "{s} s 短縮",
-  "Not moving yet":
+  "Across your {n} laps: {s} s faster than when you started":
+    "全 {n} ラップの傾向: 走り始めより {s} s 速くなりました",
+  "Work on":
+    "改善したい所",
+  "Keep doing":
+    "この調子で",
+  "most time to gain, {s} s a lap":
+    "最もタイムを縮められる所、1周あたり {s} s",
+  "not moving yet":
     "まだ変わっていない所",
-  "you lost {a} s here in the first half and {b} s in the second. Try something different: its tips are a tap away.":
-    "ここでのロスは前半 {a} s、後半 {b} s です。違う走り方を試してみましょう。コーナーをタップするとアドバイスが見られます。",
-  "The average of your first laps against your later ones, half and half. Laps that look cut, or with a spin or crash, are left out.":
-    "前半のラップと後半のラップの平均を比べています。コースをカットしたと思われるラップや、スピン・クラッシュのあるラップは除いています。",
+  "not moving yet, {a} s then {b} s":
+    "まだ変わっていない所、前半 {a} s・後半 {b} s",
+  "least consistent, varies by ±{s} s":
+    "最もばらつきが大きい所、±{s} s",
+  "Faster means your later laps against your first ones, half and half, on average.":
+    "「速く」は、前半のラップと後半のラップの平均を比べたものです。",
 };
 (globalThis.I18N_TABLES ||= {}).ja = I18N_JA;
 if (typeof module !== "undefined") module.exports = I18N_JA;

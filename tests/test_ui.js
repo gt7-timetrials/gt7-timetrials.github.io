@@ -381,8 +381,8 @@ function standIn({ withCues, csv }) {
     await c.locator(".across").waitFor();
     const across = await c.locator(".across").innerText();
     assert.match(across, /Across your 4 laps/);
-    assert.match(across, /Least consistent/, "one lap was slower in one section");
-    assert.strictEqual(await c.locator(".progress-box").count(), 0, "not getting faster: nothing about what's getting better");
+    assert.match(across, /Work on[\s\S]*most time to gain, \d\.\d\d s a lap[\s\S]*least consistent, varies by/, "one lap was slower in one section");
+    assert.ok(!/faster than when you started|Keep doing|not moving/.test(across), "not getting faster: only what to work on");
     const n = await c.locator(".across .sh-corner").last().getAttribute("data-n");
     await c.locator(`.chip[data-n="${n}"]`).click();
     assert.ok(await c.locator(".corner-detail").evaluate(d => d.classList.contains("open")), "the corner's panel opens");
@@ -399,21 +399,17 @@ function standIn({ withCues, csv }) {
     await p.context().close();
   }
 
-  // a session that gets faster: one folded line, with the corner that gained and the one that hasn't yet
+  // a session that gets faster: what to work on, the corner that hasn't moved, and what to keep doing, each corner once
   {
     const p = await page(null);
     await p.locator('input.license-file[data-i="0"]').setInputFiles(betterFile);
-    const box = coach(p).locator(".progress-box");
+    const box = coach(p).locator(".across");
     await box.waitFor();
-    assert.match(await box.locator("summary").innerText(), /What's getting better: 0\.8 s faster than when you started/);
-    assert.ok(!await box.locator("ul").first().isVisible(), "folded at first");
-    await box.locator("summary").click();
-    assert.match(await box.innerText(), /Corner \d+ 0\.\d\d s gained[\s\S]*Not moving yet[\s\S]*Corner \d+ you lost \d\.\d\d s here in the first half/);
-    await coach(p).locator(".lap-btn").nth(0).click();
-    assert.ok(await box.locator("ul").first().isVisible(), "still open for another lap");
-    const n = await box.locator(".sh-corner").last().getAttribute("data-n");
+    assert.match(await box.innerText(), /Across your 4 laps: 0\.8 s faster than when you started\s+Work on[\s\S]*most time to gain[\s\S]*not moving yet[\s\S]*Keep doing\s+Corner \d+ 0\.\d\d s gained/);
+    const ns = await box.locator(".sh-corner").evaluateAll(b => b.map(x => x.dataset.n));
+    assert.ok(ns.length <= 5 && new Set(ns).size === ns.length, `each corner once: ${ns}`);
     await box.locator(".sh-corner").last().click();
-    assert.strictEqual(await coach(p).locator(".chip.selected").getAttribute("data-n"), n, "a tap opens the corner");
+    assert.strictEqual(await coach(p).locator(".chip.selected").getAttribute("data-n"), ns.at(-1), "a tap opens the corner");
     await p.context().close();
   }
 

@@ -145,9 +145,11 @@ assert.ok(selfClose.includes("cl-same") && !/<circle class="cl-diff[^>]*cx=/.tes
   slow.lap_ms += 400;
   const across = Coach.acrossLaps(ref, laps, "the WR");
   assert.strictEqual(across.laps, 3, "the cut lap is left out");
-  assert.strictEqual(across.varies[0].n, 7, JSON.stringify(across.varies));
-  assert.ok(across.varies[0].sd > 0.1 && across.varies.every(v => [6, 7].includes(v.n)), "only where the slow lap lost time");
-  assert.ok(across.gain.length >= 1 && across.gain[0].avg >= across.gain[across.gain.length - 1].avg);
+  const varies = across.work.find(w => w.varies);
+  assert.strictEqual(varies.n, 7, JSON.stringify(across.work)); // only where the slow lap lost time
+  assert.ok(varies.varies > 0.1);
+  assert.ok(across.work[0].most > 0.5, "the corner with most time to gain comes first");
+  assert.ok(across.gained === null && !across.keep.length && !across.work.some(w => w.stuck), "not getting faster: only what to work on");
   assert.ok(Math.abs(across.idealMs - 113057) <= 15, `ideal ${across.idealMs}: the unchanged laps' sections`);
   assert.strictEqual(across.bestMs, 113057);
   assert.strictEqual(Coach.acrossLaps(ref, laps.slice(0, 3), "the WR"), null, "needs 3 clean laps");
@@ -170,11 +172,17 @@ assert.ok(selfClose.includes("cl-same") && !/<circle class="cl-diff[^>]*cx=/.tes
   const p = Coach.progressOf([...early, ...late]);
   assert.ok(Math.abs(p.gained - 0.8) < 1e-9);
   assert.deepStrictEqual(p.better.map(c => [c.n, c.causes.map(x => x.key)]), [[1, ["fullGas"]]]);
-  assert.strictEqual(p.theme, "braking");
   assert.strictEqual(p.stuck.n, 2, "costly and hardly changed; not corner 3, which costs little");
   assert.strictEqual(Coach.progressOf([...late, ...early]), null, "slower: nothing said");
   assert.strictEqual(Coach.progressOf([early[0], late[0], late[1]]), null, "needs 4 laps");
   assert.strictEqual(Coach.progressOf([run(95000, [5, 0.5, 0.1], 530, 98), late[0], late[1], late[0]]), null, "one slow first lap isn't progress");
+  // together, in Across your laps: each corner once; the improved one isn't called inconsistent, nor (being nearly
+  // fixed on the later laps) the one with most to gain
+  const a = Coach.acrossOf([...early, ...late].map(r => ({ ...r, refMs: 88000 })));
+  assert.deepStrictEqual(a.work.map(w => [w.n, Object.keys(w).slice(1)]), [[2, ["most", "stuck"]]]);
+  assert.deepStrictEqual(a.keep.map(k => k.n), [1]);
+  const b = Coach.acrossOf([...late, ...early].map(r => ({ ...r, refMs: 88000 })));
+  assert.deepStrictEqual([b.gained, b.keep, b.work.map(w => [w.n, Object.keys(w).slice(1)])], [null, [], [[1, ["most", "varies"]]]]);
   console.log("progress ok");
 }
 
