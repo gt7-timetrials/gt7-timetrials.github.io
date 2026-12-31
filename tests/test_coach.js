@@ -166,7 +166,7 @@ assert.ok(selfClose.includes("cl-same") && !/<circle class="cl-diff[^>]*cx=/.tes
 // from it), corner 2 costs the same all session, corner 3 costs little.
 {
   const run = (lapMs, lost, fullGas, minSpeed) => ({ lapMs, themes: { braking: lost[0], exit: 0.1, straight: 0.1, line: 0.1 },
-    corners: lost.map((x, i) => ({ n: i + 1, lost: x, ref: { fullGas: 500, minSpeed: 100 }, me: { fullGas: i ? 520 : fullGas, minSpeed: i ? 99 : minSpeed } })) });
+    corners: lost.map((x, i) => ({ n: i + 1, lost: x, share: x / 20, ref: { fullGas: 500, minSpeed: 100 }, me: { fullGas: i ? 520 : fullGas, minSpeed: i ? 99 : minSpeed } })) });
   const early = [run(91000, [1, 0.5, 0.1], 530, 98), run(91100, [1.1, 0.48, 0.1], 532, 98)];
   const late = [run(90300, [0.4, 0.49, 0.1], 505, 90), run(90200, [0.3, 0.5, 0.1], 503, 90)];
   const p = Coach.progressOf([...early, ...late]);
@@ -181,6 +181,12 @@ assert.ok(selfClose.includes("cl-same") && !/<circle class="cl-diff[^>]*cx=/.tes
   const a = Coach.acrossOf([...early, ...late].map(r => ({ ...r, refMs: 88000 })));
   assert.deepStrictEqual(a.work.map(w => [w.n, Object.keys(w).slice(1)]), [[2, ["most", "stuck"]]]);
   assert.deepStrictEqual(a.keep.map(k => k.n), [1]);
+  // to keep doing: only at gold pace on the later laps (3%), a corner with a reason before a bigger gain without one
+  const keep = (share, gains) => Coach.acrossOf([[91000, 0], [91100, 0], [90300, 1], [90200, 1]].map(([lapMs, k]) => ({ lapMs, refMs: 88000,
+    corners: [...gains.map(g => (k ? 0.2 : 0.2 + g)), 2].map((lost, i) => ({ n: i + 1, lost, share, ref: { fullGas: 500 },
+      me: { fullGas: i === 0 && k ? 503 : 530 } })) }))).keep.map(x => x.n);
+  assert.deepStrictEqual(keep(0.02, [0.2, 0.5, 0.3]), [1, 2], "the one with a reason first, then the biggest gain; two at most");
+  assert.deepStrictEqual(keep(0.04, [0.2, 0.5, 0.3]), [], "better, but not at gold pace yet");
   const b = Coach.acrossOf([...late, ...early].map(r => ({ ...r, refMs: 88000 })));
   assert.deepStrictEqual([b.gained, b.keep, b.work.map(w => [w.n, Object.keys(w).slice(1)])], [null, [], [[1, ["most", "varies"]]]]);
   console.log("progress ok");

@@ -859,7 +859,7 @@ const Coach = (() => {
   // the pedals: brake pressure from the braking point until the throttle is pressed again, throttle everywhere else
   // (thin = none, full thickness = 100%).
   // A recording's clean laps together, with 3 or more: up to three corners to work on and, if the laps are clearly
-  // getting faster (progressOf), up to two to keep doing, each corner once.
+  // getting faster (progressOf), up to two to keep doing (now at gold pace), each corner once.
   // Work on, in this order: `most` time to gain (on the later laps if they're getting faster, so a corner that's been
   // fixed isn't listed), `stuck` (not moving yet), `varies` (least consistent; not a corner that's clearly improving,
   // whose times differ because of that). A corner that's more than one of these has them all on one line.
@@ -883,7 +883,9 @@ const Coach = (() => {
     if (varies) add(varies.n, { varies: varies.sd });
     return {
       laps: runs.length, work, gained: progress?.gained ?? null,
-      keep: (progress?.better ?? []).filter(b => !work.some(w => w.n === b.n)).slice(0, 2),
+      // only corners that are green on the later laps (gold pace, like the map), with a reason first, then the biggest gain
+      keep: (progress?.better ?? []).filter(b => b.green && !work.some(w => w.n === b.n))
+        .sort((a, b) => !!b.causes.length - !!a.causes.length || b.gained - a.gained).slice(0, 2),
       idealMs: Math.round(runs[0].refMs + 1000 * sections.reduce((a, x) => a + x.best, 0)),
       bestMs: Math.min(...runs.map(r => r.lapMs)),
     };
@@ -922,7 +924,8 @@ const Coach = (() => {
       .sort((a, b) => Math.abs(b.by) / b.min - Math.abs(a.by) / a.min).slice(0, 2)
       .map(({ key, from, to }) => ({ key, from, to }));
     const better = corners.filter(c => c.lost.clear && c.lost.by < 0).sort((a, b) => a.lost.by - b.lost.by)
-      .map(c => ({ n: c.n, gained: -c.lost.by, causes: causes(c.i) }));
+      .map(c => ({ n: c.n, gained: -c.lost.by, causes: causes(c.i),
+        green: colour(c.lost.to, mean(second.map(r => r.corners[c.i].share))) === "good" }));
     // not moving yet: still costly, and its gap closed less than half as much as the whole lap's (laps generally get
     // better, so a small gain of its own isn't enough); the most costly one
     const gap = change(r => r.corners.reduce((s, c) => s + c.lost, 0), 0), closed = c => 1 - c.to / c.from;

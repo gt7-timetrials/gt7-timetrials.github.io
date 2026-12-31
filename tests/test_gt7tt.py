@@ -645,6 +645,8 @@ class UiTest(unittest.TestCase):
             four_laps(s1, multi)
             better = os.path.join(tmp, "s1_getting_better.csv")
             four_laps(s1, better, (50, 45, 3, 0))
+            gold = os.path.join(tmp, "s1_gold_getting_better.csv")  # the same with the gold run: gold pace by the end
+            four_laps(os.path.join(root_dir(), "data", "license", "laps", "S-1.csv"), gold, (50, 45, 3, 0))
             root = os.path.join(self.HERE, "..")
             main, where = main_app_methods(root)
             if os.environ.get("GITHUB_ACTIONS"):  # on GitHub, main must be there: otherwise this checks nothing
@@ -653,12 +655,16 @@ class UiTest(unittest.TestCase):
                 current = bridge_methods(f.read())
             apps = json.dumps({"main": main, "mainFrom": where, "first": FIRST_PLAY_APP, "current": current})
             r = subprocess.run(["node", os.path.join(self.HERE, "test_ui.js"), f"http://127.0.0.1:{server.server_port}/",
-                                s1, multi, apps, better], capture_output=True, text=True, timeout=300, env=node_env())
+                                s1, multi, apps, better, gold], capture_output=True, text=True, timeout=300, env=node_env())
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         finally:
             server.shutdown()
             server.server_close()
             http.server.SimpleHTTPRequestHandler.log_message = handler_log
+
+
+def root_dir():
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
 def four_laps(src, dst, extras=(0, 0, 20, 0)):

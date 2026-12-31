@@ -3,7 +3,7 @@
 // website; and in this checkout's app, with audio cues. The apps are stand-ins for window.GT7App that record what
 // the page asks of them. Run by tests/test_gt7tt.py (UiTest), which builds the site and serves it, and reads each
 // app's bridge methods (name -> numbers of arguments) from its Java code:
-//   node tests/test_ui.js <site url> <S-1 recording.csv> <4-lap S-1 recording.csv> <apps.json> <the same, getting faster.csv>
+//   node tests/test_ui.js <site url> <S-1 recording.csv> <4-lap S-1 recording.csv> <apps.json> <the same, getting faster.csv> <the gold run, getting faster.csv>
 //   apps.json: { main, mainFrom, first, current }
 const { chromium, devices } = require("playwright");
 const assert = require("assert");
@@ -11,7 +11,7 @@ const fs = require("fs");
 const { keysInCode, nonLiteralCalls, keysOnPage } = require("./i18n_keys.js");
 const ES = require("../site/lang/es.js");
 
-const [url, s1File, multiFile, appsJson, betterFile] = process.argv.slice(2);
+const [url, s1File, multiFile, appsJson, betterFile, goldFile] = process.argv.slice(2);
 const s1 = fs.readFileSync(s1File, "utf8");
 const APPS = JSON.parse(appsJson);
 
@@ -405,11 +405,16 @@ function standIn({ withCues, csv }) {
     await p.locator('input.license-file[data-i="0"]').setInputFiles(betterFile);
     const box = coach(p).locator(".across");
     await box.waitFor();
-    assert.match(await box.innerText(), /Across your 4 laps: 0\.8 s faster than when you started\s+Work on[\s\S]*most time to gain[\s\S]*not moving yet[\s\S]*Keep doing\s+Corner \d+ 0\.\d\d s gained/);
+    assert.match(await box.innerText(), /Across your 4 laps: 0\.8 s faster than when you started\s+Work on[\s\S]*most time to gain[\s\S]*not moving yet/);
+    assert.ok(!/Keep doing/.test(await box.innerText()), "faster, but no corner at gold pace: nothing to keep doing yet");
     const ns = await box.locator(".sh-corner").evaluateAll(b => b.map(x => x.dataset.n));
     assert.ok(ns.length <= 5 && new Set(ns).size === ns.length, `each corner once: ${ns}`);
     await box.locator(".sh-corner").last().click();
     assert.strictEqual(await coach(p).locator(".chip.selected").getAttribute("data-n"), ns.at(-1), "a tap opens the corner");
+    await coach(p).locator(".nav-btn.close").click();
+    await p.locator('input.license-file[data-i="0"]').setInputFiles(goldFile);
+    await box.getByText("Keep doing").waitFor();
+    assert.match(await box.innerText(), /0\.8 s faster than when you started[\s\S]*Keep doing\s+Corner \d+ 0\.\d\d s gained/, "at gold pace: what to keep doing");
     await p.context().close();
   }
 
